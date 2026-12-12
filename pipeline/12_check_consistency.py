@@ -50,6 +50,8 @@ REQUIRED = {
     "sentence_rule": ["about", "analysis", "report"],
     "n_used": ["extraction", "analysis", "report"],
     "sentence_groups": ["about", "analysis", "report"],
+    "n_caution": ["analysis", "report"],
+    "caution_rule": ["analysis", "report"],
     "sentence_1970s": ["about", "analysis", "report"],
     "grp_tree_trend_ci": ["analysis", "report"],
     "grp_shrub_trend_ci": ["analysis", "report"],

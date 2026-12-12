@@ -362,7 +362,7 @@ a.report small{font-weight:400;opacity:.85;font-size:13px}
       <div class="controls">
         <input type="search" id="sq" placeholder="Filter species, common name or family" aria-label="Filter species">
         <select id="sKind" aria-label="Kind"><option value="">Species &amp; cultivars</option><option value="species">Wild species only</option><option value="cultivar">Cultivars only</option></select>
-        <select id="sSig" aria-label="Evidence"><option value="">Any evidence</option><option value="p">p &lt; 0.05</option><option value="q">q &lt; 0.1 (survives multiple testing)</option><option value="rob">Earlier on both measures</option></select>
+        <select id="sSig" aria-label="Evidence"><option value="">Any evidence</option><option value="p">p &lt; 0.05</option><option value="q">q &lt; 0.1 (survives multiple testing)</option><option value="rob">Earlier on both measures</option><option value="nocaution">No caution mark</option></select>
         <label class="tog"><input type="checkbox" id="sLong"> Include long-flowering taxa</label>
         <span class="count" id="scount"></span>
       </div>
@@ -373,6 +373,7 @@ a.report small{font-weight:400;opacity:.85;font-size:13px}
         <th class="sortable num" data-k="p_mean">p</th><th class="sortable num" data-k="q_mean">q</th>
         <th class="sortable num" data-k="slope_first">First-appearance shift</th><th class="sortable num" data-k="temp_sens">Days per °C</th>
       </tr></thead><tbody></tbody></table></div>
+      <p class="cap">Shifts are in days per decade. Typical onset is the average date of a plant's first leaflet mention across all its well-covered years, so it shows when in the year the plant flowers, not where it is now. <span data-fx="caution_rule">…</span> <b data-fx="n_caution">…</b> plants are marked.</p>
       <div class="panel" id="spDetail"></div>
     </section>
 
@@ -825,21 +826,27 @@ function initSpeciesTable(){
   document.querySelectorAll("#stable th.sortable").forEach(th=>th.addEventListener("click",()=>{ const k=th.dataset.k; sortDir = sortK===k ? -sortDir : 1; sortK=k; renderSpecies(); }));
   ["#sq","#sKind","#sSig","#sLong"].forEach(s=>$(s).addEventListener("input",renderSpecies));
   renderSpecies();
-  const best = [...A.species].filter(s=>s.kind==="species" && !s.long_flowering && s.slope_mean<0).sort((a,b)=>a.p_mean-b.p_mean)[0];
+  const best = [...A.species].filter(s=>s.kind==="species" && !s.long_flowering && s.slope_mean<0 && !s.caution.length && s.n_seasons>=15).sort((a,b)=>a.p_mean-b.p_mean)[0];
   showSpecies(best.key);
+}
+function cautionText(s){
+  const t=[];
+  if(s.caution.includes("start")) t.push(`Its first appearance moved ${fmt(s.slope_first)} days per decade, against ${fmt(s.slope_mean)} for mid-flowering, so most of the change comes from later mentions dropping out. That can happen when the leaflets simply mention it less often.`);
+  if(s.caution.includes("thinned")) t.push(`Its first-appearance trend reverses (${fmt(s.robustness.thinned_fortnightly)} days per decade) when the weekly years are thinned to fortnightly.`);
+  return t.join(" ");
 }
 function robustEarly(s){ return s.slope_mean<0 && s.slope_first<0 && s.robustness.thinned_fortnightly!=null && s.robustness.thinned_fortnightly<0; }
 function renderSpecies(){
   const q=$("#sq").value.trim().toLowerCase(), kind=$("#sKind").value, sig=$("#sSig").value, inclLong=$("#sLong").checked;
   let S = A.species.filter(s=>(inclLong || !s.long_flowering) && (!kind||s.kind===kind) && (!q || (s.key+" "+(s.common||"")+" "+(s.family||"")+" "+s.names_as_written.join(" ")).toLowerCase().includes(q))
-    && (!sig || (sig==="p" ? s.p_mean<.05 : sig==="q" ? s.q_mean<.1 : robustEarly(s))));
+    && (!sig || (sig==="p" ? s.p_mean<.05 : sig==="q" ? s.q_mean<.1 : sig==="nocaution" ? !s.caution.length : robustEarly(s))));
   S.sort((a,b)=>{ const x=a[sortK], y=b[sortK]; if(x==null) return 1; if(y==null) return -1; return (typeof x==="string"? x.localeCompare(y) : x-y)*sortDir; });
   $("#scount").textContent = `${S.length} of ${A.species.length} taxa`;
   const max = 30;
   $("#stable tbody").innerHTML = S.map(s=>{
     const w = Math.min(Math.abs(s.slope_mean),max)/max*65;
     const bar = `<div class="barcell"><span class="mid"></span><span class="b" style="${s.slope_mean<0?`right:50%;width:${w}px;background:var(--early);border-radius:4px 0 0 4px`:`left:50%;width:${w}px;background:var(--late);border-radius:0 4px 4px 0`}"></span></div>`;
-    return `<tr class="srow${s.long_flowering?" longf":""}" data-k="${esc(s.key)}" aria-selected="${s.key===selSp}" tabindex="0"><td>${sci(s.key)}${s.kind==="cultivar"?' <span class="chip">cultivar</span>':""}${s.long_flowering?' <span class="chip warn" title="80% of mentions spread over '+s.spread+' days. Trend is unreliable.">long-flowering</span>':""}<div class="sub">${esc(/^(a|an) /i.test(s.common||"")?"":s.common||"")}</div></td><td>${esc(s.family||"–")}</td><td class="mono">${s.typical_onset}</td><td class="num">${s.n_seasons}</td><td class="num">${s.spread}d</td>
+    return `<tr class="srow${s.long_flowering?" longf":""}" data-k="${esc(s.key)}" aria-selected="${s.key===selSp}" tabindex="0"><td>${sci(s.key)}${s.kind==="cultivar"?' <span class="chip">cultivar</span>':""}${s.long_flowering?' <span class="chip warn" title="80% of mentions spread over '+s.spread+' days. Trend is unreliable.">long-flowering</span>':""}${s.caution.length?' <span class="chip warn" title="'+esc(cautionText(s))+'">caution</span>':""}<div class="sub">${esc(/^(a|an) /i.test(s.common||"")?"":s.common||"")}</div></td><td>${esc(s.family||"–")}</td><td class="mono">${s.typical_onset}</td><td class="num">${s.n_seasons}</td><td class="num">${s.spread}d</td>
       <td class="num">${fmt(s.slope_mean)}</td><td>${bar}</td><td class="num">${pf(s.p_mean)}</td><td class="num">${s.q_mean.toFixed(2)}</td><td class="num">${fmt(s.slope_first)}</td><td class="num">${fmt(s.temp_sens)}</td></tr>`;
   }).join("");
   document.querySelectorAll(".srow").forEach(r=>{ r.addEventListener("click",()=>showSpecies(r.dataset.k)); r.addEventListener("keydown",e=>{if(e.key==="Enter")showSpecies(r.dataset.k)}); });
@@ -862,6 +869,7 @@ function showSpecies(k){
       <dt>Typical onset</dt><dd>${s.typical_onset} (mid-flowering ${s.typical_centroid})</dd>
       <dt>Mid-flowering trend</dt><dd>${fmt(s.slope_mean)} d/decade, p ${pf(s.p_mean)}, q ${s.q_mean.toFixed(2)}</dd>
       <dt>First-appearance trend</dt><dd>${fmt(s.slope_first)} d/decade (p ${pf(s.p_first)}); thinned to fortnightly ${fmt(rob.thinned_fortnightly)}</dd>
+      ${s.caution.length?`<dt>Caution</dt><dd>${esc(cautionText(s))}</dd>`:""}
       <dt>Temperature</dt><dd>${s.temp_sens==null?"–":`${fmt(s.temp_sens)} days per °C of the 60 days before onset (p ${pf(s.temp_sens_p)})`}</dd>
       <dt>Evidence</dt><dd>${s.n_mentions} mentions over ${s.n_seasons} well-sampled seasons, ${s.first_season}–${s.last_season}</dd>
       <dt>Plant group</dt><dd>${esc((GR.groups.find(e=>e.plants.includes(s.key))||{}).group||"–")}</dd>

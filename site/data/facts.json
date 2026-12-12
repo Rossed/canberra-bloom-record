@@ -49,10 +49,12 @@
  "fabaceae_shift": "+1.8",
  "acacia_shift": "−0.3",
  "genus_p": "0.033",
- "report_pages": "20",
+ "report_pages": "21",
  "last_leaflet": "2026-09-16",
  "n_used": "17,825",
  "sentence_rule": "Only records where the leaflet prints both the genus and the species name in full are used: 17,825 of the 22,307 plant records.",
+ "n_caution": "56",
+ "caution_rule": "Plants marked “caution” moved at least 10 days per decade, but their first appearance moved less than half as far or the other way, or their first-appearance trend reverses when the weekly years are thinned to fortnightly. Their shift may come mostly from the leaflets mentioning them less often, so treat it with caution.",
  "assumptions": [
   {
    "group": "Which records count",
@@ -149,6 +151,12 @@
    "title": "Long-flowering plants are flagged",
    "rule": "Plants whose mentions spread over more than 150 days of the year are labelled long-flowering; their dates mostly reflect which weeks a volunteer walked past. They are included in the all-plants figures, hidden by default in the species table, and left out of the spread chart and the family comparison.",
    "count": "94 plants"
+  },
+  {
+   "group": "Measuring flowering time",
+   "title": "Some large plant shifts are marked for caution",
+   "rule": "A plant whose mid-flowering date moved at least 10 days per decade is marked “caution” if its first appearance moved less than half as far, or the other way: most of its change then comes from later mentions dropping out, which can happen when the leaflets simply mention it less often. It is also marked if its first-appearance trend reverses when the weekly years are thinned to fortnightly.",
+   "count": "56 plants"
   },
   {
    "group": "Measuring flowering time",

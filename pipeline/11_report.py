@@ -45,6 +45,7 @@ BG2, LINE = "#eef1ec", "#dde2dc"
 ACCENT, ACCENT_SOFT = "#3d6b58", "#e2ece6"
 EARLY, LATE, NEUTRAL = "#2a78d6", "#eb6834", "#8a918c"
 SERIES2 = "#9dbfae"
+WARN = "#a86a00"
 
 for name, f in [("Spectral", "Spectral-Regular"), ("Spectral-It", "Spectral-Italic"), ("Spectral-SB", "Spectral-SemiBold"),
                 ("Spectral-SBIt", "Spectral-SemiBoldItalic"), ("Plex", "IBMPlexSans-Regular"), ("Plex-Md", "IBMPlexSans-Medium"),
@@ -529,14 +530,16 @@ s += [P("3 · FINDINGS", "eyebrow"), P("The whole garden is flowering earlier", 
       PageBreak()]
 
 # ---- 4. species
-best = sorted([x for x in S if x["kind"] == "species" and not x["long_flowering"] and x["slope_mean"] < 0], key=lambda x: x["p_mean"])
+# featured plant: the clearest earlier shift among wild species with no caution mark and 15+ well-covered years (same rule as the website)
+best = sorted([x for x in S if x["kind"] == "species" and not x["long_flowering"] and x["slope_mean"] < 0 and not x["caution"] and x["n_seasons"] >= 15],
+              key=lambda x: x["p_mean"])
 ex = best[0]
 s += [P("4 · WHICH PLANTS", "eyebrow"), P("Which plants are shifting", "h1"),
       P(f"Most plants moved earlier, but by different amounts, and a few moved later. The left chart shows the spread across the {len(SH)} plants with a clear flowering season. The box on the right summarises whether plant families shift together."),
       two_up([chart_hist(), P(f"{earlyM} of {len(SH)} plants ({round(100 * earlyM / len(SH))}%) moved earlier. If nothing were changing, about half would by chance.", "cap")],
              [P("Do families shift together?", "h3"), P(f"Mostly no. Family explains only {FX['family_share']} of the differences between species, no more than random groupings would (p {pf(FT['permutation_p'])}). Species within a family vary widely. The detail follows the species tables.", "body")], W),
       P("One plant in detail", "h2"),
-      P(f"<b>{sci(ex['key'])}</b>{(' (' + esc(ex['common']) + ')') if ex['common'] and not re.match(r'(?i)^(a|an) ', ex['common']) else ''} has the strongest evidence of an earlier shift among wild species. Each grey dot is one leaflet that mentioned it. The green dots mark the middle of each year's mentions."),
+      P(f"<b>{sci(ex['key'])}</b>{(' (' + esc(ex['common']) + ')') if ex['common'] and not re.match(r'(?i)^(a|an) ', ex['common']) else ''} has the strongest evidence of an earlier shift among wild species recorded over at least 15 well-covered years, leaving out plants marked “caution” (see the next page). Its first appearance moved {fmt(ex['slope_first'])} days per decade, close to its mid-flowering shift. Each grey dot is one leaflet that mentioned it. The green dots mark the middle of each year's mentions."),
       chart_species(ex),
       P(f"Mid-flowering moved {fmt(ex['slope_mean'])} days per decade over {ex['n_seasons']} well-covered years ({ex['first_season']}–{ex['last_season']}). The earliest dates are at the top.", "cap"),
       PageBreak()]
@@ -547,16 +550,19 @@ later = sorted([x for x in SH if x["slope_mean"] > 0], key=lambda x: x["p_mean"]
 
 def sp_row(x):
     common = x["common"] if x["common"] and not re.match(r"(?i)^(a|an) ", x["common"]) else ""
-    return [P(sci(x["key"]) + (f"<br/><font color='{INK3}' size='7.5'>{esc(common)}</font>" if common else ""), "cell"), esc(x["family"] or "–"),
-            x["typical_onset"], str(x["n_seasons"]), fmt(x["slope_mean"]), pf(x["p_mean"]), f"{x['q_mean']:.2f}"]
+    warn = f"<br/><font name='Plex-SB' color='{WARN}' size='7'>CAUTION</font>" if x["caution"] else ""
+    return [P(sci(x["key"]) + (f"<br/><font color='{INK3}' size='7.5'>{esc(common)}</font>" if common else "") + warn, "cell"), esc(x["family"] or "–"),
+            x["typical_onset"], str(x["n_seasons"]), fmt(x["slope_first"]), fmt(x["slope_mean"]), pf(x["p_mean"]), f"{x['q_mean']:.2f}"]
 
 
-hdr = ["Plant", "Family", "Usually starts", "Years", "Shift (days/decade)", "p", "q"]
-cw = [W * .34, W * .17, W * .13, W * .08, W * .12, W * .08, W * .08]
+hdr = ["Plant", "Family", "Usually starts", "Years", "First-mention shift", "Mid-flowering shift", "p", "q"]
+cw = [W * .26, W * .175, W * .10, W * .065, W * .12, W * .12, W * .09, W * .07]
+n_warn_tab = sum(1 for x in top + later if x["caution"])
 s += [P("4 · WHICH PLANTS (CONTINUED)", "eyebrow"), P("Plants with the clearest shifts", "h2"),
       P(f"These tables list the plants whose change is least likely to be chance, measured by the p value. With {len(S)} plants tested, a few will look significant by luck. The q value corrects for that: q below 0.1 means the shift is unlikely to be a false alarm. {qE} plants moved earlier and {qL} later with q below 0.1. Treat the rest as leads."),
-      P("Moving earlier", "h3"), data_table(hdr, [sp_row(x) for x in top], cw, numcols=(3, 4, 5, 6)),
-      Spacer(1, 4 * mm), KeepTogether([P("Moving later", "h3"), data_table(hdr, [sp_row(x) for x in later], cw, numcols=(3, 4, 5, 6))]),
+      P("Moving earlier", "h3"), data_table(hdr, [sp_row(x) for x in top], cw, numcols=(3, 4, 5, 6, 7)),
+      Spacer(1, 4 * mm), KeepTogether([P("Moving later", "h3"), data_table(hdr, [sp_row(x) for x in later], cw, numcols=(3, 4, 5, 6, 7))]),
+      P(f"Shifts are in days per decade. The table is ranked by the mid-flowering shift; the first-mention shift is shown as a check. “Usually starts” is the average date of a plant's first leaflet mention across all its well-covered years, so it describes when in the year the plant flowers, not where it is now. {FX['caution_rule']} {n_warn_tab} plants in these tables are marked, and {FX['n_caution']} plants overall.", "cap"),
       P("Long-flowering plants (in flower for more than about five months of the year) are left out. Their dates mostly reflect which weeks a volunteer happened to pass, not when they flowered. The full list of plants, with search and charts, is on the website's Findings page.", "cap"),
       Spacer(1, 5 * mm), Rule(W), Spacer(1, 2 * mm)]
 
