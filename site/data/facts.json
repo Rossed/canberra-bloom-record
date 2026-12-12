@@ -53,8 +53,8 @@
  "last_leaflet": "2026-09-16",
  "n_used": "17,825",
  "sentence_rule": "Only records where the leaflet prints both the genus and the species name in full are used: 17,825 of the 22,307 plant records.",
- "n_caution": "56",
- "caution_rule": "Plants marked “caution” moved at least 10 days per decade, but their first appearance moved less than half as far or the other way, or their first-appearance trend reverses when the weekly years are thinned to fortnightly. Their shift may come mostly from the leaflets mentioning them less often, so treat it with caution.",
+ "n_caution": "96",
+ "caution_rule": "Plants marked “caution” moved at least 10 days per decade, but their first appearance moved less than half as far or the other way, or their first-appearance trend reverses when the weekly years are thinned to fortnightly, or they have fewer than 10 well-covered years. Their shift may come mostly from the leaflets mentioning them less often or from too few years, so treat it with caution.",
  "assumptions": [
   {
    "group": "Which records count",
@@ -155,8 +155,8 @@
   {
    "group": "Measuring flowering time",
    "title": "Some large plant shifts are marked for caution",
-   "rule": "A plant whose mid-flowering date moved at least 10 days per decade is marked “caution” if its first appearance moved less than half as far, or the other way: most of its change then comes from later mentions dropping out, which can happen when the leaflets simply mention it less often. It is also marked if its first-appearance trend reverses when the weekly years are thinned to fortnightly.",
-   "count": "56 plants"
+   "rule": "A plant whose mid-flowering date moved at least 10 days per decade is marked “caution” if its first appearance moved less than half as far, or the other way: most of its change then comes from later mentions dropping out, which can happen when the leaflets simply mention it less often. It is also marked if its first-appearance trend reverses when the weekly years are thinned to fortnightly, or if it has fewer than 10 well-covered years, because a few unusual years can then produce a large trend.",
+   "count": "96 plants"
   },
   {
    "group": "Measuring flowering time",

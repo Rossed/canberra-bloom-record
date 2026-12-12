@@ -111,8 +111,9 @@ def build_facts(A=None, D=None):
     P_ = A["params"]
     f["n_caution"] = str(sum(1 for s in S if s["caution"]))
     f["caution_rule"] = (f"Plants marked “caution” moved at least {P_['caution_min']} days per decade, but their first appearance moved less than half as far "
-                         "or the other way, or their first-appearance trend reverses when the weekly years are thinned to fortnightly. "
-                         "Their shift may come mostly from the leaflets mentioning them less often, so treat it with caution.")
+                         "or the other way, or their first-appearance trend reverses when the weekly years are thinned to fortnightly, "
+                         f"or they have fewer than {P_['caution_years']} well-covered years. "
+                         "Their shift may come mostly from the leaflets mentioning them less often or from too few years, so treat it with caution.")
     f["assumptions"] = [
         # --- which records count
         dict(group="Which records count", title="Bold means in flower",
@@ -170,7 +171,7 @@ def build_facts(A=None, D=None):
              rule=f"Plants whose mentions spread over more than {P_['long_days']} days of the year are labelled long-flowering; their dates mostly reflect which weeks a volunteer walked past. They are included in the all-plants figures, hidden by default in the species table, and left out of the spread chart and the family comparison.",
              count=f"{sum(1 for s in S if s['long_flowering'])} plants"),
         dict(group="Measuring flowering time", title="Some large plant shifts are marked for caution",
-             rule=f"A plant whose mid-flowering date moved at least {P_['caution_min']} days per decade is marked “caution” if its first appearance moved less than half as far, or the other way: most of its change then comes from later mentions dropping out, which can happen when the leaflets simply mention it less often. It is also marked if its first-appearance trend reverses when the weekly years are thinned to fortnightly.",
+             rule=f"A plant whose mid-flowering date moved at least {P_['caution_min']} days per decade is marked “caution” if its first appearance moved less than half as far, or the other way: most of its change then comes from later mentions dropping out, which can happen when the leaflets simply mention it less often. It is also marked if its first-appearance trend reverses when the weekly years are thinned to fortnightly, or if it has fewer than {P_['caution_years']} well-covered years, because a few unusual years can then produce a large trend.",
              count=f"{sum(1 for s in S if s['caution'])} plants"),
         dict(group="Measuring flowering time", title="Trends are straight lines",
              rule="Change over time is measured as a straight-line trend in days per decade. Real change may speed up, slow down or reverse.",

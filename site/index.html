@@ -833,6 +833,7 @@ function cautionText(s){
   const t=[];
   if(s.caution.includes("start")) t.push(`Its first appearance moved ${fmt(s.slope_first)} days per decade, against ${fmt(s.slope_mean)} for mid-flowering, so most of the change comes from later mentions dropping out. That can happen when the leaflets simply mention it less often.`);
   if(s.caution.includes("thinned")) t.push(`Its first-appearance trend reverses (${fmt(s.robustness.thinned_fortnightly)} days per decade) when the weekly years are thinned to fortnightly.`);
+  if(s.caution.includes("few_years")) t.push(`The trend rests on only ${s.n_seasons} well-covered years, so a few unusual years can produce a large shift.`);
   return t.join(" ");
 }
 function robustEarly(s){ return s.slope_mean<0 && s.slope_first<0 && s.robustness.thinned_fortnightly!=null && s.robustness.thinned_fortnightly<0; }

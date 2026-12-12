@@ -186,6 +186,7 @@ q_first = bh([main[k]["first"]["p"] for k in keys])
 q_mean = bh([main[k]["mean"]["p"] for k in keys])
 
 CAUTION_MIN = 10    # only shifts of at least this many days per decade are checked
+CAUTION_YEARS = 10  # large shifts from fewer well-covered years than this are marked
 CAUTION_RATIO = 0.5  # flag a plant if its first appearance moved less than half as far as its mid-flowering date
 # ---------------- temperature linkage ----------------
 species_out, pooled_rows = [], []
@@ -231,6 +232,8 @@ for i, k in enumerate(keys):
         caution.append("start")      # the start barely moved: the shift comes from later mentions dropping out
     if abs(sm_) >= CAUTION_MIN and th_ is not None and th_ * sm_ < 0:
         caution.append("thinned")    # reverses when weekly years are thinned to fortnightly
+    if abs(sm_) >= CAUTION_MIN and len(ok) < CAUTION_YEARS:
+        caution.append("few_years")  # a large shift resting on only a few well-covered years
     species_out.append(dict(
         caution=caution,
         key=k, kind=m["kind"], family=m["family"], common=common,
@@ -450,7 +453,7 @@ out = dict(climate_splice=dict(acorn_end=splice["acorn_end"], era5_end=splice["e
                                r_tmax=splice["tmax"]["monthly_anomaly_r"], r_tmin=splice["tmin"]["monthly_anomaly_r"]),
            series_counts={k: sum(1 for r in D if r.get("series") == k) for k in ("IFTW", "FFF")},
            generated=datetime.datetime.now().isoformat(timespec="seconds"),
-           last_full_year=LAST_FULL, series_switch=SERIES_SWITCH, params=dict(min_year_n=MIN_YEAR_N, long_days=LONG_DAYS, min_seasons=MIN_SEASONS, min_span=MIN_SPAN, max_gap=MAX_GAP, temp_window=TEMP_WINDOW, caution_ratio=CAUTION_RATIO, caution_min=CAUTION_MIN),
+           last_full_year=LAST_FULL, series_switch=SERIES_SWITCH, params=dict(min_year_n=MIN_YEAR_N, long_days=LONG_DAYS, min_seasons=MIN_SEASONS, min_span=MIN_SPAN, max_gap=MAX_GAP, temp_window=TEMP_WINDOW, caution_ratio=CAUTION_RATIO, caution_min=CAUTION_MIN, caution_years=CAUTION_YEARS),
            n_brochures=len(D), n_keys_total=len(obs), species=species_out, community=community,
            climate=climate, climate_trends=climate_trends, families=families, family_test=family_test, genera=genera, effort=effort_out)
 os.makedirs(os.path.join(ROOT, "site", "data"), exist_ok=True)
