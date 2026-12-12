@@ -7,20 +7,20 @@
  "n_fff": "248",
  "n_wayback": "181",
  "n_records": "22,307",
- "n_taxa": "376",
+ "n_taxa": "375",
  "n_flagged": "56",
  "pct_species": "83%",
- "n_renamed": "1,078",
+ "n_renamed": "1,076",
  "shift": "−5.2",
  "shift_abs_round": "5",
- "shift_ci": "−7.9 to −2.5",
+ "shift_ci": "−7.9 to −2.4",
  "shift_total_words": "two weeks",
  "shift_total_days": "15",
- "thinned_first": "−3.9",
- "thinned_first_ci": "−6.5 to −1.2",
+ "thinned_first": "−3.8",
+ "thinned_first_ci": "−6.5 to −1.1",
  "raw_first": "−1.2",
- "n_short": "282",
- "n_short_earlier": "187",
+ "n_short": "281",
+ "n_short_earlier": "186",
  "pct_short_earlier": "66%",
  "q_earlier": "7",
  "q_later": "1",
@@ -28,31 +28,31 @@
  "warming_1dp": "0.3 °C",
  "warming_words": "about a third of a degree",
  "warming_spring": "+0.50 °C",
- "sens_range": "3.4–7.9",
+ "sens_range": "3.4–8.0",
  "expected_range": "−1.0 to −2.2",
  "share": "19–42%",
- "share_words": "a fifth to a third",
- "year_r": "−0.61",
- "year_r_detrended": "−0.43",
- "rain_r": "+0.09",
+ "share_words": "a fifth to half",
+ "year_r": "−0.62",
+ "year_r_detrended": "−0.45",
+ "rain_r": "+0.10",
  "earliest_years": "2014, 2019 and 2024",
  "latest_years": "1997, 2000 and 2004",
- "handover_step": "+3.1",
+ "handover_step": "+3.4",
  "family_share": "6%",
- "family_perm_p": "0.362",
+ "family_perm_p": "0.353",
  "family_n_clear": "4",
  "family_clear": "Ericaceae, Cunoniaceae, Proteaceae and Rutaceae",
  "family_n": "13",
  "family_within_sd": "±21",
  "family_noise_sd": "±15",
- "family_true_sd": "±14",
+ "family_true_sd": "±15",
  "fabaceae_shift": "+1.8",
  "acacia_shift": "−0.3",
- "genus_p": "0.046",
- "report_pages": "14",
+ "genus_p": "0.033",
+ "report_pages": "20",
  "last_leaflet": "2026-09-16",
- "n_used": "17,883",
- "sentence_rule": "Only records where the leaflet prints both the genus and the species name in full are used: 17,883 of the 22,307 plant records.",
+ "n_used": "17,825",
+ "sentence_rule": "Only records where the leaflet prints both the genus and the species name in full are used: 17,825 of the 22,307 plant records.",
  "assumptions": [
   {
    "group": "Which records count",
@@ -63,20 +63,26 @@
   {
    "group": "Which records count",
    "title": "Genus and species must both be printed",
-   "rule": "A record is used only if the leaflet prints the genus in full and the species name. Excluded: cultivars printed without a species (3,012), genus-only names such as “Grevillea sp.” (735), abbreviated genera such as “H. suaveolens” (5), hybrids (236) and names the Atlas of Living Australia doesn't recognise (37).",
-   "count": "17,883 used"
+   "rule": "A record is used only if the leaflet prints the genus in full and the species name. Excluded: cultivars printed without a species (3,012), genus-only names such as “Grevillea sp.” (735), abbreviated genera such as “H. suaveolens” (5), hybrids (236) and names the Atlas of Living Australia doesn't recognise (9).",
+   "count": "17,825 used"
+  },
+  {
+   "group": "Which records count",
+   "title": "Ferns, conifers and cycads are left out",
+   "rule": "These plants have no flowers. Leaflets feature them for their foliage, cones or form (for example the Wollemi pine and the soft tree fern), so their mentions are not treated as flowering.",
+   "count": "125 records"
   },
   {
    "group": "Which records count",
    "title": "Fruit and foliage mentions are left out",
    "rule": "If the text about a plant describes only fruit, seeds, cones or foliage and no flowers, the record is not treated as flowering. This is judged by keywords, so a few may be misclassified.",
-   "count": "399 left out"
+   "count": "360 left out"
   },
   {
    "group": "Which records count",
    "title": "Italics used where a leaflet has no bold",
    "rule": "Five early ANBG pages print plant names in italics instead of bold; there, italic names followed by a garden bed number are used. One Friends PDF has no font information at all; its names were matched against known genera at each numbered stop.",
-   "count": "79 + 10 records"
+   "count": "77 + 10 records"
   },
   {
    "group": "Which records count",
@@ -87,26 +93,26 @@
   {
    "group": "Reading the names",
    "title": "Spelling and line-break repairs",
-   "rule": "Names split across lines (“Leptosper- mum”), run together (“Banksiarepens”), or carrying stray punctuation are re-joined. Misspellings (“Grevillia”) are corrected to the closest name the Atlas of Living Australia recognises.",
-   "count": "115 spellings corrected"
+   "rule": "Names split across lines (“Leptosper- mum”), run together (“Banksiarepens”), or carrying stray punctuation are re-joined. Misspellings are corrected to the closest name the Atlas of Living Australia recognises; where the Atlas doesn't recognise a misspelt genus (“Grevillia”, “Eremphila”), the closest genus printed correctly elsewhere in the leaflets is used. Matches to animals with the same spelling are rejected.",
+   "count": "144 spellings corrected"
   },
   {
    "group": "Reading the names",
    "title": "Old names mapped to current names",
    "rule": "Names are converted to the currently accepted species using the Atlas of Living Australia (e.g. Bracteantha bracteata → Xerochrysum bracteatum). A few mappings may be misapplied; they can be reviewed on the Check accuracy page.",
-   "count": "1,027 records renamed"
+   "count": "1,016 records renamed"
   },
   {
    "group": "Reading the names",
    "title": "Printed species kept when the Atlas knows only the genus",
    "rule": "Where the Atlas recognises the genus but not the printed species, the species is used exactly as printed.",
-   "count": "329 records"
+   "count": "330 records"
   },
   {
    "group": "Reading the names",
    "title": "Subspecies and varieties grouped with their species",
    "rule": "Records naming a subspecies or variety are counted under the species (e.g. Banksia spinulosa var. spinulosa → Banksia spinulosa).",
-   "count": "2,027 records"
+   "count": "2,029 records"
   },
   {
    "group": "Reading the names",
@@ -124,7 +130,7 @@
    "group": "Measuring flowering time",
    "title": "Each plant's year starts at its quietest time",
    "rule": "So that summer flowerers aren't split at New Year, each plant's flowering year starts at the quietest point in its calendar, and is labelled by the calendar year in which it flowers.",
-   "count": "376 plants"
+   "count": "375 plants"
   },
   {
    "group": "Measuring flowering time",
@@ -136,7 +142,7 @@
    "group": "Measuring flowering time",
    "title": "Only well-covered years count",
    "rule": "A plant's year counts only if the leaflets covered its flowering window with no gap longer than 28 days. A plant needs at least 8 such years spread over 10+ years.",
-   "count": "376 plants qualify"
+   "count": "375 plants qualify"
   },
   {
    "group": "Measuring flowering time",
@@ -179,10 +185,92 @@
    "title": "Many plants tested at once",
    "rule": "With hundreds of plants tested, some will look significant by chance. q values correct for this; single-plant results are treated as leads, not findings.",
    "count": "—"
+  },
+  {
+   "group": "Plant groups",
+   "title": "Groups come from published descriptions, checked by hand",
+   "rule": "Each plant is grouped as a tree, shrub, herb, climber, orchid or rosette tree using how botanists describe it in the AusTraits database, then checked by a reviewer familiar with the Gardens. Cultivars take the group of their wild species. Plants described as both tree and shrub form their own group.",
+   "count": "16 of 375 plants regrouped by the reviewer"
+  },
+  {
+   "group": "Plant groups",
+   "title": "Small groups are shown but not interpreted",
+   "rule": "Groups with fewer than 20 plants (climbers, orchids, rosette trees, grasses) are listed, but too few to say how the group is changing.",
+   "count": "17 plants"
+  },
+  {
+   "group": "The 1970s records",
+   "title": "Same name rule as the leaflets",
+   "rule": "A 1970s record is used only if the genus and a plain species name were both recorded. Hybrids are left out, as are cards whose year wasn't recorded.",
+   "count": "1,508 of 1,558 plants"
+  },
+  {
+   "group": "The 1970s records",
+   "title": "Blank weeks are read two ways",
+   "rule": "The volunteers marked each week N (not flowering), B (bud) or F (flowering), but many weeks are blank, which may mean not looked at or not flowering. The main reading counts a flowering spell only if a not-flowering or bud mark falls within two weeks either side. The second reading treats blanks as not flowering. Both are shown.",
+   "count": "62 and 93 plants compared"
+  },
+  {
+   "group": "The 1970s records",
+   "title": "Weeks dated to the middle of each quarter-month",
+   "rule": "The sheets have four columns per month, not calendar weeks, so each column is dated to the middle of its quarter of the month. Weeks when almost nothing was recorded anywhere in the Gardens are treated as unrecorded.",
+   "count": "70 weeks unrecorded"
   }
  ],
+ "groups_n_main": "4",
+ "groups_n_reviewed": "22",
+ "groups_min": "20",
+ "grp_tree_n": "34",
+ "grp_tree_trend": "−4.0",
+ "grp_tree_trend_ci": "−9.1 to +1.2",
+ "grp_tree_deg": "−4.2",
+ "grp_tree_deg_ci": "−7.2 to −1.2",
+ "grp_shrub_n": "238",
+ "grp_shrub_trend": "−6.9",
+ "grp_shrub_trend_ci": "−9.7 to −4.1",
+ "grp_shrub_deg": "−4.4",
+ "grp_shrub_deg_ci": "−6.2 to −2.7",
+ "grp_herb_n": "38",
+ "grp_herb_trend": "−5.8",
+ "grp_herb_trend_ci": "−9.8 to −1.7",
+ "grp_herb_deg": "−0.4",
+ "grp_herb_deg_ci": "−2.5 to +1.6",
+ "grp_treeshrub_n": "48",
+ "grp_treeshrub_trend": "−1.1",
+ "grp_treeshrub_trend_ci": "−7.3 to +5.0",
+ "grp_treeshrub_deg": "−2.9",
+ "grp_treeshrub_deg_ci": "−6.3 to +0.6",
+ "grp_herb_vs_shrub_p": "<0.01",
+ "grp_tree_vs_shrub_deg": "0.2",
+ "sentence_groups": "Trees and shrubs respond to warmth by about the same amount: 4.2 and 4.4 days earlier per °C. Herbs have also moved earlier over the years (5.8 days per decade), but their timing barely follows warm spells (0.4 days per °C), so something other than warmth is probably moving them.",
+ "h70_span": "1974–1981",
+ "h70_n_plants": "62",
+ "h70_n_plants_b": "93",
+ "h70_diff": "13.2",
+ "h70_diff_ci": "−20.4 to −6.2",
+ "h70_diff_b": "14.2",
+ "h70_diff_b_ci": "−21.3 to −7.1",
+ "h70_warmth": "6.7",
+ "h70_warmth_ci": "−10.0 to −3.4",
+ "h70_warmth_b": "5.4",
+ "h70_warmth_b_ci": "−9.5 to −1.2",
+ "h70_warmth_plants": "201",
+ "h70_warmth_plants_b": "360",
+ "h70_dropone": "5.9–8.6",
+ "h70_joined": "−3.9",
+ "h70_joined_ci": "−6.7 to −1.1",
+ "h70_leaf_only": "−3.4",
+ "h70_leaf_only_ci": "−7.2 to +0.3",
+ "h70_last_gap": "47",
+ "h70_trimmed": "1.1",
+ "h70_trimmed_ci": "−8.4 to +6.4",
+ "h70_cooler": "1.0 °C",
+ "h70_n_named": "1,508",
+ "h70_n_rows": "1,558",
+ "h70_n_F": "29,260",
+ "sentence_1970s": "Weekly records kept by Gardens volunteers in 1974–1981 tell the same story: within those eight years, plants flowered about 6.7 days earlier for each degree of extra warmth. Compared with those records, the leaflets now put plants about 13 days earlier, but the two were kept in different ways, so that comparison is only a hint.",
  "sentence_shift": "The plants in the Gardens now flower about 5 days earlier per decade than in 1997, roughly two weeks over the whole period.",
- "sentence_warming": "Canberra has warmed by about a third of a degree each decade since 1997, and in warmer years plants flowered 3.4–7.9 days earlier for each degree of extra warmth.",
- "sentence_share": "On these figures, warming accounts for roughly a fifth to a third of the change (19–42%). Rainfall made no clear difference.",
+ "sentence_warming": "Canberra has warmed by about a third of a degree each decade since 1997, and in warmer years plants flowered 3.4–8.0 days earlier for each degree of extra warmth.",
+ "sentence_share": "On these figures, warming accounts for roughly a fifth to half of the change (19–42%). Rainfall made no clear difference.",
  "sentence_families": "Plant families are not shifting in their own distinctive ways: family explains only 6% of the differences between species. Most families are moving earlier along with the garden as a whole, and the wattles are the main exception."
 }

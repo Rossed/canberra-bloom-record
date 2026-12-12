@@ -245,6 +245,10 @@ a.report small{font-weight:400;opacity:.85;font-size:13px}
           <p>For every plant, the dates it appeared in the leaflets each year were noted, and the middle of those dates was taken as that year's flowering time. Only plants seen in at least eight different years were used, which left <b data-n="plants">436</b> plants. Then came the key question: did that flowering time move earlier or later as the years went by?</p></li>
         <li><h3>The results were compared with Canberra's weather</h3>
           <p>Official temperature records for Canberra from the Bureau of Meteorology, and rainfall records, were used to see whether plants flowered earlier in warmer or wetter years. The Bureau's long-term record currently ends in 2024. For the months since then, a weather model that closely matches the Bureau's figures was used.</p></li>
+        <li><h3>Older records from the 1970s were added</h3>
+          <p>From 1974 to 1981, volunteers at the Gardens noted on cards, week by week, whether each of <b data-fx="h70_n_rows">1,558</b> plants was in bud, in flower or not flowering. The cards were later typed into a spreadsheet. These records were compared with the leaflets, and used on their own to see whether plants flowered earlier in warmer years back then too.</p></li>
+        <li><h3>Plants were sorted into trees, shrubs and herbs</h3>
+          <p>Each plant was grouped using how botanists describe it in the AusTraits database of Australian plants, and the groups were then checked by hand. This shows whether trees, shrubs and herbs have changed in different ways.</p></li>
         <li><h3>The work was double-checked</h3>
           <p>In 2014 the leaflets changed format. They began coming out every two weeks instead of every week, and each became a fixed walk of 15 stops instead of about 20 plants. With fewer leaflets and fewer plants, a plant tends to be spotted a little later, even if nothing has changed. That's why the middle of each plant's flowering time is used rather than the first day it was seen. The analysis was also repeated in several other ways, for example treating the early years as if they too were fortnightly, and using the Gardens' leaflets on their own. The result held each time, and nothing changed when the Friends took over the leaflets in 2016. A separate page lets anyone compare a leaflet with what the computer picked out, to measure how accurate it was.</p></li>
       </ol>
@@ -255,6 +259,8 @@ a.report small{font-weight:400;opacity:.85;font-size:13px}
         <p><b>Warmth plays a part.</b> <span data-fx="sentence_warming"></span></p>
         <p><b>But warming explains only part of it.</b> <span data-fx="sentence_share"></span> The rest is likely due to changes in the Gardens themselves, such as plants maturing, new plantings and watering, and to changes in who wrote the leaflets and which paths they walked.</p>
         <p><b>Plant families move together with the garden.</b> <span data-fx="sentence_families"></span></p>
+        <p><b>Trees, shrubs and herbs.</b> <span data-fx="sentence_groups"></span></p>
+        <p><b>Records from the 1970s agree.</b> <span data-fx="sentence_1970s"></span></p>
       </div>
 
       <a class="report" href="report/canberra-bloom-record.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download the full report (PDF) <small>· <span data-fx="report_pages">12</span> pages, easy to print or email</small></span></a>
@@ -266,6 +272,7 @@ a.report small{font-weight:400;opacity:.85;font-size:13px}
         <li>Because of this, the result for any single plant is not reliable. The overall pattern across hundreds of plants is much more trustworthy.</li>
         <li>Since 2014 each leaflet features 15 plants and comes out every two weeks, so recent years have about a third as many records as the early years. The analysis allows for this, but it does make recent years less certain.</li>
         <li>There are no leaflets for April to June 2020 or for mid-August to October 2021, the periods of COVID-19 restrictions and lockdown in Canberra.</li>
+        <li>The 1970s records were kept by many volunteers who didn't all record in the same way, and many weeks were left blank. A blank may mean nobody looked, or that the plant wasn't flowering. The results are shown both ways.</li>
         <li>The findings are best read as a strong hint, not as proof.</li>
       </ul>
 
@@ -399,6 +406,21 @@ a.report small{font-weight:400;opacity:.85;font-size:13px}
       <div class="panel"><h3>Reading the evidence</h3><ol class="reasons" id="reasons"></ol></div>
     </section>
 
+    <section class="block" id="groups">
+      <div><div class="eyebrow">Plant groups</div><h2>Trees, shrubs and herbs</h2></div>
+      <p class="prose" id="grIntro"></p>
+      <div class="panel">
+        <div class="legend"><span><i class="pt" style="background:var(--ink)"></i>Estimate</span><span><i style="background:var(--accent-soft);border:1px solid var(--accent);height:8px"></i>95% confidence interval</span><span><i style="background:var(--neutral);width:2px;height:12px"></i>No change</span></div>
+        <div class="tablewrap"><table id="grTable"><thead><tr><th>Group</th><th class="num">Plants</th><th>Change in flowering time, days per decade</th><th>Days earlier (−) or later (+) per °C warmer</th></tr></thead><tbody></tbody></table></div>
+        <p class="cap" id="grCap"></p>
+      </div>
+    </section>
+
+    <section class="block" id="history">
+      <div><div class="eyebrow">Back to the 1970s</div><h2>Weekly records from 1974 to 1981</h2></div>
+      <div id="hiBody"></div>
+    </section>
+
     <section class="block" id="assumptions">
       <div><div class="eyebrow">Rules and assumptions</div><h2>What was assumed, and how often it applies</h2></div>
       <p class="prose"><b data-fx="sentence_rule"></b> Every other rule and assumption behind the results is listed below, with how many records or plants it affects. The Leaflets page shows, for every record, whether it was used and why not.</p>
@@ -465,12 +487,12 @@ function sci(name){
   if(!name) return "";
   return esc(name).replace(/('[^']*'?)|\b(subsp\.|var\.|f\.|sp\.|×)|([^'\s][^'\s]*)/g,(m,c,r,w)=> c ? c : r ? r : `<span class="sp">${w}</span>`);
 }
-let B = [], A = null, FX = {}, charts = {};
+let B = [], A = null, FX = {}, GR = null, HI = null, charts = {};
 setTimeout(route, 0);
 
 const getJSON = u => fetch(u, {cache:"no-cache"}).then(r=>{ if(!r.ok) throw new Error(u+" "+r.status); return r.json(); });
-Promise.all([getJSON("data/brochures.json"), getJSON("data/analysis.json"), getJSON("data/facts.json")])
-.then(([b,a,f]) => { FX = f; document.addEventListener("click", e => { const hl = e.target.closest("[data-hl]"); if (hl){ hlPlant = hl.dataset.hl; if (hl.getAttribute("href") === location.hash){ e.preventDefault(); route(); } } }, true); document.addEventListener("click", e => { const a = e.target.closest("[data-scroll]"); if (a){ e.preventDefault(); document.getElementById(a.dataset.scroll).scrollIntoView({behavior:"smooth"}); } }); B = b; A = a; loaded = true; initAbout(); initExtraction(); route(); })
+Promise.all([getJSON("data/brochures.json"), getJSON("data/analysis.json"), getJSON("data/facts.json"), getJSON("data/groups.json"), getJSON("data/history.json")])
+.then(([b,a,f,g,h]) => { FX = f; GR = g; HI = h; document.addEventListener("click", e => { const hl = e.target.closest("[data-hl]"); if (hl){ hlPlant = hl.dataset.hl; if (hl.getAttribute("href") === location.hash){ e.preventDefault(); route(); } } }, true); document.addEventListener("click", e => { const a = e.target.closest("[data-scroll]"); if (a){ e.preventDefault(); document.getElementById(a.dataset.scroll).scrollIntoView({behavior:"smooth"}); } }); B = b; A = a; loaded = true; initAbout(); initExtraction(); route(); })
 .catch(e => { $("#loading").textContent = "Couldn't load the data files (" + e.message + "). Serve this folder over HTTP rather than opening the file directly."; });
 
 let analysisReady = false, checkReady = false, loaded = false;
@@ -693,7 +715,65 @@ function initAnalysis(){
   safely("species", initSpeciesTable, "#spDetail");
   safely("climate", initWhy, "#reasons");
   safely("method", initMethod, "#method");
+  safely("groups", initGroups, "#grIntro");
+  safely("history", initHistory, "#hiBody");
   safely("assumptions", initAssumptions, "#asTable");
+}
+
+/* A small interval chart: dot for the estimate, bar for the 95% range, line at zero */
+function ivl(e, lo, hi){
+  if (!e) return `<span class="note">too few plants</span>`;
+  const W = 220, x = v => 6 + (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * (W - 12);
+  return `<span style="display:inline-flex;align-items:center;gap:10px"><svg width="${W}" height="18" role="img" aria-label="${fmt(e.est)}, range ${fmt(e.lo)} to ${fmt(e.hi)}">
+    <line x1="${x(0)}" x2="${x(0)}" y1="1" y2="17" stroke="var(--neutral)" stroke-width="1"/>
+    <rect x="${x(e.lo)}" y="5" width="${Math.max(2, x(e.hi) - x(e.lo))}" height="8" rx="4" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1"/>
+    <circle cx="${x(e.est)}" cy="9" r="4.5" fill="var(--ink)" stroke="var(--surface)" stroke-width="1.5"/></svg>
+    <span class="mono" style="font-size:12.5px;white-space:nowrap">${fmt(e.est)} <span style="color:var(--ink-3)">(${fmt(e.lo)} to ${fmt(e.hi)})</span></span></span>`;
+}
+function initGroups(){
+  const G = GR.groups, byG = Object.fromEntries(G.map(e=>[e.group,e]));
+  $("#grIntro").innerHTML = `Each plant was grouped as a tree, shrub, herb, climber, orchid or rosette tree using how botanists describe it in the <a href="https://austraits.org" target="_blank" rel="noopener">AusTraits</a> database, and the groups were then checked by hand (${GR.n_changed} plants were moved to a different group). Plants that grow as either a tree or a shrub form their own group. <b>${FX.sentence_groups}</b>`;
+  $("#grTable tbody").innerHTML = G.map(e => `<tr><td style="white-space:nowrap"><b>${esc(e.group)}</b></td><td class="num">${e.n}</td>`
+    + (e.enough ? `<td>${ivl(e.trend,-16,10)}</td><td>${ivl(e.per_degree,-10,4)}</td>`
+                : `<td colspan="2" class="note">Too few plants to interpret: ${e.plants.map(sci).join(", ")}</td>`) + `</tr>`).join("");
+  const hs = GR.comparisons["Herb vs Shrub"].per_degree, sb = GR.by_season;
+  $("#grCap").innerHTML = `Groups with fewer than ${GR.min_group} plants are listed but not interpreted. Uncertainty allows for plants in the same year sharing weather and volunteers. `
+    + `Trees moved earlier over time by less than shrubs (${FX.grp_tree_trend} against ${FX.grp_shrub_trend} days per decade), but with only ${byG.Tree.n} trees the range is wide and includes no change. Per degree of warmth, trees and shrubs respond almost identically (they differ by ${FX.grp_tree_vs_shrub_deg} days). `
+    + `Herbs stand apart: their response to warmth is weaker than shrubs' by ${Math.abs(hs.est).toFixed(1)} days per °C (p ${pf(hs.p)}). Most of the herbs (${sb["Herb|Dec–Mar"].n} of ${byG.Herb.n}) flower in summer, but that isn't the whole explanation, because summer-flowering shrubs still respond (${fmt(sb["Shrub|Dec–Mar"].per_degree.est)} days per °C). Herbs may answer more to rain or day length than to warmth. The groups were checked by a reviewer, and a second review is under way.`;
+}
+function initHistory(){
+  const M = HI.modes.strict, MB = HI.modes.blankN, w = M.warmth["60"], wb = MB.warmth["60"], w9 = M.warmth["90"];
+  const rows = M.table.slice().sort((a,b)=>a.key.localeCompare(b.key));
+  $("#hiBody").innerHTML = `
+    <p class="prose">From 1974 to 1981, volunteers at the Gardens kept a card for each of ${FX.h70_n_rows} plants and marked it week by week as not flowering (N), in bud (B) or flowering (F). The cards were handwritten and later typed into a spreadsheet, which records ${FX.h70_n_F} weeks of flowering. They were kept for a different purpose from the leaflets, by different people and in different ways, so they are used here as a separate check. <b>${FX.sentence_1970s}</b></p>
+    <div class="stats">
+      <div class="stat"><span class="v">${FX.h70_warmth} d</span><span class="l">earlier per °C of warmth in the 60 days before flowering, within 1974–81 (${w.n_plants} plants, 95% CI ${FX.h70_warmth_ci})</span></div>
+      <div class="stat"><span class="v">${FX.h70_diff} d</span><span class="l">earlier mid-flowering in the leaflets (1997–now) than in the 1970s records, ${M.n_plants} plants (95% CI ${FX.h70_diff_ci})</span></div>
+      <div class="stat"><span class="v">${FX.h70_cooler}</span><span class="l">how much cooler Canberra was in 1974–81 than in 1997–${A.last_full_year}, on average</span></div>
+      <div class="stat"><span class="v">${FX.h70_joined} d</span><span class="l">per decade, joining both records for the same plants, 1974 to now (95% CI ${FX.h70_joined_ci})</span></div>
+    </div>
+    <div class="cards2">
+      <div class="panel"><h3>Warmer years flowered earlier then too</h3>
+        <p class="prose">Within the eight years, each plant was compared with itself: in years when the weeks before it flowered were warmer than usual, did it flower earlier? It did, by about ${FX.h70_warmth} days per °C over a 60-day run-up (${fmt(w9.est)} over 90 days). Leaving out any one year still gives ${FX.h70_dropone} days per °C. This doesn't depend on the leaflets at all, and it is close to what the leaflets show for recent years (${FX.sens_range} days per °C).</p></div>
+      <div class="panel"><h3>Why the comparison with the leaflets is only a hint</h3>
+        <p class="prose">The volunteers' cards follow a plant to the end of its flowering, but the leaflets tend to feature a plant while it is at its best. On average a plant's last leaflet mention comes ${FX.h70_last_gap} days before the last week the 1970s volunteers saw it in flower. If the last quarter of each 1970s flowering spell is cut off to match, the ${FX.h70_diff}-day gap shrinks to ${FX.h70_trimmed} days (95% CI ${FX.h70_trimmed_ci}). So most of the gap could come from the different way the records were kept, rather than from a real change.</p></div>
+    </div>
+    <div class="panel"><h3>Reading the blank weeks</h3>
+      <p class="prose">Many weeks on the cards are blank. The records' author says a blank is a mix of "nobody looked" and "looked, not flowering". The main figures use a strict reading: a flowering spell counts only if a not-flowering or bud mark is recorded within two weeks before and after it. Treating every blank as not flowering (except in ${HI.gap_years.reduce((a,b)=>a+b[1],0)} weeks when almost nothing was recorded anywhere in the Gardens) gives similar answers.</p>
+      <div class="tablewrap"><table><thead><tr><th></th><th class="num">Strict reading (main)</th><th class="num">Blank = not flowering</th></tr></thead><tbody>
+        <tr><td>Plants compared with the leaflets</td><td class="num">${M.n_plants}</td><td class="num">${MB.n_plants}</td></tr>
+        <tr><td>Leaflets minus 1970s, mid-flowering (days)</td><td class="num">−${FX.h70_diff} (${FX.h70_diff_ci})</td><td class="num">−${FX.h70_diff_b} (${FX.h70_diff_b_ci})</td></tr>
+        <tr><td>Trend per decade, both records joined</td><td class="num">${FX.h70_joined} (${FX.h70_joined_ci})</td><td class="num">${fmt(MB.joined.est)} (${fmt(MB.joined.lo)} to ${fmt(MB.joined.hi)})</td></tr>
+        <tr><td>Trend per decade, leaflets only, same plants</td><td class="num">${FX.h70_leaf_only} (${FX.h70_leaf_only_ci})</td><td class="num">${fmt(MB.leaflets_only.est)} (${fmt(MB.leaflets_only.lo)} to ${fmt(MB.leaflets_only.hi)})</td></tr>
+        <tr><td>Days earlier per °C within 1974–81 (60-day run-up)</td><td class="num">${FX.h70_warmth} (${FX.h70_warmth_ci}), ${w.n_plants} plants</td><td class="num">${FX.h70_warmth_b} (${FX.h70_warmth_b_ci}), ${wb.n_plants} plants</td></tr>
+      </tbody></table></div>
+      <p class="cap">Only plants with a defined flowering season, at least two flowering spells in the 1970s and at least three well-covered years in the leaflets are compared. The warmth figures use every named plant in the 1970s records, whether or not it appears in the leaflets. Uncertainty ranges for the warmth figures allow for the plants in one year sharing the same weather.</p></div>
+    <div class="panel"><h3>Plant by plant</h3>
+      <p class="cap">The ${rows.length} plants compared under the strict reading. Mid-flowering is the middle of the weeks a plant was in flower, averaged over the years. Click a plant to see its leaflet record.</p>
+      <div class="tablewrap" style="max-height:420px;overflow-y:auto"><table><thead><tr><th>Plant</th><th class="num">1970s spells</th><th class="num">Mid-flowering 1974–81</th><th class="num">Leaflet years</th><th class="num">Mid-flowering in leaflets</th><th class="num">Difference (days)</th></tr></thead><tbody>
+        ${rows.map(r=>`<tr class="hirow" data-k="${esc(r.key)}" style="cursor:pointer"><td>${sci(r.key)}${r.common?`<div class="note">${esc(r.common)}</div>`:""}</td><td class="num">${r.n70}</td><td class="num">${r.mid70}</td><td class="num">${r.n_leaf}</td><td class="num">${r.mid_leaf}</td><td class="num" style="color:var(${r.diff<0?"--early":"--late"})">${fmt(r.diff)}</td></tr>`).join("")}
+      </tbody></table></div></div>`;
+  document.querySelectorAll(".hirow").forEach(r => r.addEventListener("click", () => { showSpecies(r.dataset.k); document.getElementById("spDetail").scrollIntoView({behavior:"smooth", block:"start"}); }));
 }
 
 function initFamilies(){
@@ -784,6 +864,8 @@ function showSpecies(k){
       <dt>First-appearance trend</dt><dd>${fmt(s.slope_first)} d/decade (p ${pf(s.p_first)}); thinned to fortnightly ${fmt(rob.thinned_fortnightly)}</dd>
       <dt>Temperature</dt><dd>${s.temp_sens==null?"–":`${fmt(s.temp_sens)} days per °C of the 60 days before onset (p ${pf(s.temp_sens_p)})`}</dd>
       <dt>Evidence</dt><dd>${s.n_mentions} mentions over ${s.n_seasons} well-sampled seasons, ${s.first_season}–${s.last_season}</dd>
+      <dt>Plant group</dt><dd>${esc((GR.groups.find(e=>e.plants.includes(s.key))||{}).group||"–")}</dd>
+      ${(h=>h?`<dt>1974–81 records</dt><dd>mid-flowering ${h.mid70} over ${h.n70} flowering spells, against ${h.mid_leaf} in the leaflets</dd>`:"")(HI.modes.strict.table.find(r=>r.key===s.key))}
     </dl>`;
   const fmtDate = iso => new Date(iso+"T00:00:00Z").toLocaleDateString("en-AU",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
   const pts = s.points.map(([yr,d,iso])=>({x:yr,y:d,iso}));
@@ -881,8 +963,10 @@ function initMethod(){
     <p><b>Names.</b> Each name was matched with the Atlas of Living Australia name-matching service, kingdom Plantae, which maps synonyms to the current accepted species. Where ALA only knew the genus, the printed species name is kept. Only records that print both the genus in full and the species are analysed. Cultivars printed with their species are analysed as their own taxa; cultivars printed without a species, abbreviated genera and hybrids are shown but not analysed. See <a href="#analysis" data-scroll="assumptions">Rules and assumptions</a>. Reviewer corrections from the Check accuracy page override ALA.</p>
     <p><b>Timing.</b> Each taxon's year starts at its quietest point in the calendar, so a summer bloomer isn't split across 31 December. A season counts only if the leaflets covered that species' flowering window with no gap longer than ${p.max_gap} days. Taxa need ${p.min_seasons}+ such seasons spanning ${p.min_span}+ years. The main measure is the mid-flowering date, the mean of a season's mention dates, because it isn't biased by the 2014 switch from weekly to fortnightly leaflets. First-appearance date is reported alongside, raw and with the weekly years thinned to fortnightly. Per-taxon trends are ordinary least squares with Benjamini–Hochberg q-values. The garden-wide trend pools each taxon's anomalies, with standard errors clustered by both species and year.</p>
     <p><b>Climate.</b> Daily maximum and minimum temperature from BOM's ACORN-SAT v2.6 homogenised dataset for Canberra (070351), from the Bureau's public FTP, through ${sp.acorn_end}. After that, ERA5 reanalysis at the ANBG site, adjusted by calendar month to match ACORN over 1990–2024 (monthly anomaly r = ${sp.r_tmax.toFixed(2)} for maxima, ${sp.r_tmin.toFixed(2)} for minima). Rainfall is from ERA5 (Open-Meteo archive), because BOM station rainfall isn't on the public FTP and the Climate Data Online site blocks scripted downloads.</p>
+    <p><b>Plant groups.</b> Growth form from AusTraits 8.0.0 (plant_growth_form): a plant is a tree when at least 60% of its tree-or-shrub descriptions say tree (mallee counts as tree), a shrub when no more than 25% do, and "tree or shrub" in between; herb or climber when more than half of all descriptions say so. Orchids and rosette trees (grass trees, the Gymea lily) were set by the reviewer. Group trends and per-°C figures pool each plant's anomalies, clustered by species and year, as for the garden-wide trend.</p>
+    <p><b>1970s records.</b> ${FX.h70_n_rows} plant cards, one sheet per year 1974–1981, 48 columns per year (four per month, each dated to the middle of its quarter-month). ${FX.h70_n_named} have a genus and plain species name and were matched with the Atlas of Living Australia. A flowering spell's season and mid-date are worked out with the same plant calendar as the leaflets. The within-1970s warmth test uses each plant's main flowering spell per year (plants with spells in at least three years), compares its mid-date with the mean temperature over a fixed run-up before the plant's usual start, and clusters uncertainty by year (8 years, t with 7 degrees of freedom).</p>
     <p><b>Limits.</b> A leaflet is a guided walk, not a survey. A plant is recorded when a volunteer chose to feature it, so these dates are noisy proxies for flowering. Results for single species should be treated as hypotheses. Analysis generated ${esc(A.generated)}.</p>
-    <p><b>Credits.</b> Leaflets written by volunteers of the <a href="https://www.anbg.gov.au/gardens/visiting/iftw/iftw-archive/index.html" target="_blank" rel="noopener">Australian National Botanic Gardens</a> and the <a href="https://friendsanbg.org.au/discover-the-gardens/flowers-fruit-and-foliage-walks/" target="_blank" rel="noopener">Friends of the ANBG</a>. Short excerpts are quoted for analysis only. Taxonomy from the <a href="https://www.ala.org.au" target="_blank" rel="noopener">Atlas of Living Australia</a>. Temperature: Bureau of Meteorology ACORN-SAT (CC BY). Rainfall and recent temperature: Copernicus ERA5 via <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0). Code and data: <a href="https://github.com/Rossed/canberra-bloom-record" target="_blank" rel="noopener">github.com/Rossed/canberra-bloom-record</a>.</p>`;
+    <p><b>Credits.</b> Leaflets written by volunteers of the <a href="https://www.anbg.gov.au/gardens/visiting/iftw/iftw-archive/index.html" target="_blank" rel="noopener">Australian National Botanic Gardens</a> and the <a href="https://friendsanbg.org.au/discover-the-gardens/flowers-fruit-and-foliage-walks/" target="_blank" rel="noopener">Friends of the ANBG</a>. Short excerpts are quoted for analysis only. Taxonomy from the <a href="https://www.ala.org.au" target="_blank" rel="noopener">Atlas of Living Australia</a>. Temperature: Bureau of Meteorology ACORN-SAT (CC BY). Rainfall and recent temperature: Copernicus ERA5 via <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0). Growth forms: <a href="https://doi.org/10.5281/zenodo.24543275" target="_blank" rel="noopener">AusTraits</a> (CC BY 4.0). 1974–81 weekly records: kept by ANBG volunteers, transcribed from their cards. Code and data: <a href="https://github.com/Rossed/canberra-bloom-record" target="_blank" rel="noopener">github.com/Rossed/canberra-bloom-record</a>.</p>`;
 }
 
 /* ================= CHECK ACCURACY ================= */

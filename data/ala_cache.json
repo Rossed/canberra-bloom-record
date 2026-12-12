@@ -35053,5 +35053,50 @@
 "noIssue"
 ],
 "order": "Sapindales"
+},
+"Cheiranthera telfordii": {
+"success": true,
+"scientificName": "Cheiranthera telfordii",
+"rank": "species",
+"matchType": "exactMatch",
+"family": "Pittosporaceae",
+"genus": "Cheiranthera",
+"species": "Cheiranthera telfordii",
+"vernacularName": null,
+"synonymType": null,
+"issues": [
+"noIssue"
+],
+"order": "Apiales"
+},
+"Eucalyptus bennettiae": {
+"success": true,
+"scientificName": "Eucalyptus",
+"rank": "genus",
+"matchType": "higherMatch",
+"family": "Myrtaceae",
+"genus": "Eucalyptus",
+"species": null,
+"vernacularName": "Gum Trees",
+"synonymType": null,
+"issues": [
+"noIssue"
+],
+"order": "Myrtales"
+},
+"Nematolepis squamea subsp. squamea": {
+"success": true,
+"scientificName": "Nematolepis squamea subsp. squamea",
+"rank": "subspecies",
+"matchType": "exactMatch",
+"family": "Rutaceae",
+"genus": "Nematolepis",
+"species": "Nematolepis squamea",
+"vernacularName": "Satinwood",
+"synonymType": null,
+"issues": [
+"noIssue"
+],
+"order": "Sapindales"
 }
 }

@@ -1,0 +1,2634 @@
+{
+"Acacia alata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (18)",
+"height_m": 0.92
+},
+"Acacia amoena": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7); tree (1)",
+"height_m": 1.8
+},
+"Acacia aneura": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (14); tree (25)",
+"height_m": 4.7
+},
+"Acacia aphylla": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.8
+},
+"Acacia baileyana": {
+"group": "Tree",
+"suggested": "Tree or shrub",
+"reviewed": true,
+"described": "shrub (9); tree (9)",
+"height_m": 4.3
+},
+"Acacia beckleri": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (11); tree (1)",
+"height_m": 2.1
+},
+"Acacia boormanii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (13); tree (1)",
+"height_m": 2.4
+},
+"Acacia caesiella": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "mallee (2); shrub (4); tree (2)",
+"height_m": 2.4
+},
+"Acacia cardiophylla": {
+"group": "Shrub",
+"suggested": "Tree or shrub",
+"reviewed": true,
+"described": "shrub (5); tree (4)",
+"height_m": 1.8
+},
+"Acacia cognata": {
+"group": "Tree",
+"suggested": "Tree or shrub",
+"reviewed": true,
+"described": "shrub (6); tree (7)",
+"height_m": 3.9
+},
+"Acacia cognata 'Green Mist'": {
+"group": "Shrub",
+"suggested": "Tree or shrub",
+"reviewed": true,
+"described": "shrub (6); tree (7)",
+"height_m": 3.9
+},
+"Acacia consobrina": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 0.87
+},
+"Acacia covenyi": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (5); tree (4)",
+"height_m": 3.8
+},
+"Acacia dawsonii": {
+"group": "Shrub",
+"suggested": "Tree or shrub",
+"reviewed": true,
+"described": "shrub (8); tree (4)",
+"height_m": 1.2
+},
+"Acacia fauntleroyi": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (4); tree (4)",
+"height_m": 3.7
+},
+"Acacia filicifolia": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (4); tree (8)",
+"height_m": 5.2
+},
+"Acacia fimbriata": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (8); tree (9)",
+"height_m": 3.1
+},
+"Acacia flexifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7); tree (1)",
+"height_m": 1.1
+},
+"Acacia gordonii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 0.99
+},
+"Acacia ingramii": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (5); tree (4)",
+"height_m": 3
+},
+"Acacia kybeanensis": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (8); tree (1)",
+"height_m": 1.6
+},
+"Acacia leprosa 'Scarlet Blaze'": {
+"group": "Shrub",
+"suggested": "Tree or shrub",
+"reviewed": true,
+"described": "shrub (24); tree (13)",
+"height_m": 3.1
+},
+"Acacia linifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7)",
+"height_m": 2.2
+},
+"Acacia melanoxylon": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (9); tree (24)",
+"height_m": 6
+},
+"Acacia myrtifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (22)",
+"height_m": 1.1
+},
+"Acacia oshanesii": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (4); tree (4)",
+"height_m": 4.1
+},
+"Acacia parvipinnula": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (5); tree (5)",
+"height_m": 4.6
+},
+"Acacia phasmoides": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (10); tree (2)",
+"height_m": 2
+},
+"Acacia podalyriifolia": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (5); tree (9)",
+"height_m": 3.4
+},
+"Acacia pravissima": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (6); tree (6)",
+"height_m": 2.6
+},
+"Acacia pravissima 'Kuranga Cascade'": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (6); tree (6)",
+"height_m": 2.6
+},
+"Acacia pycnantha": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (10); tree (11)",
+"height_m": 3.3
+},
+"Acacia siculiformis": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (8); tree (1)",
+"height_m": 1.6
+},
+"Acacia subulata": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (5); tree (3)",
+"height_m": 2.2
+},
+"Acacia terminalis": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (16); tree (13)",
+"height_m": 1.9
+},
+"Acacia ulicifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (15); tree (1)",
+"height_m": 1
+},
+"Acronychia littoralis": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "tree (5)",
+"height_m": 5.8
+},
+"Actinodium cunninghamii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.53
+},
+"Actinotus helianthi": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (5)",
+"height_m": 0.58
+},
+"Adenanthos obovatus": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 0.74
+},
+"Allocasuarina littoralis": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "herb (1); shrub (6); tree (15)",
+"height_m": 4.8
+},
+"Allocasuarina torulosa": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "tree (11)",
+"height_m": 9.6
+},
+"Alloxylon pinnatum": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "tree (6)",
+"height_m": 8.7
+},
+"Alyogyne huegelii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7)",
+"height_m": 1.8
+},
+"Alyogyne huegelii 'West Coast Gem'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": true,
+"described": "shrub (7)",
+"height_m": 1.8
+},
+"Androcalva fraseri": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (2); tree (4)",
+"height_m": 3.1
+},
+"Angophora costata": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "tree (19)",
+"height_m": 14.8
+},
+"Anigozanthos flavidus": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (5)",
+"height_m": 2
+},
+"Anigozanthos manglesii": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (16)",
+"height_m": 0.63
+},
+"Arthropodium milleflorum": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (9)",
+"height_m": 0.56
+},
+"Asterolasia hexapetala": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 2.5
+},
+"Backhousia citriodora": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": true,
+"described": "shrub (3); tree (5)",
+"height_m": 14.2
+},
+"Backhousia myrtifolia": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": true,
+"described": "shrub (4); tree (9)",
+"height_m": 4.9
+},
+"Baeckea crassifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (9)",
+"height_m": 0.53
+},
+"Banksia aemula": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (6); tree (6)",
+"height_m": 4.3
+},
+"Banksia aquilonia": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (3); tree (5)",
+"height_m": 6.3
+},
+"Banksia baueri": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (8); tree (1)",
+"height_m": 1.8
+},
+"Banksia baxteri": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7); tree (1)",
+"height_m": 2.4
+},
+"Banksia blechnifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 0.37
+},
+"Banksia conferta": {
+"group": "Shrub",
+"suggested": "Tree or shrub",
+"reviewed": true,
+"described": "shrub (5); tree (2)",
+"height_m": 2.2
+},
+"Banksia epica": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4); tree (1)",
+"height_m": 1.5
+},
+"Banksia ericifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (18); tree (6)",
+"height_m": 2.8
+},
+"Banksia ericifolia 'Red Clusters'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (18); tree (6)",
+"height_m": 2.8
+},
+"Banksia heliantha": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 1.5
+},
+"Banksia integrifolia": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (7); tree (30)",
+"height_m": 5.8
+},
+"Banksia marginata": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (16); tree (9)",
+"height_m": 2.3
+},
+"Banksia media": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (14); tree (5)",
+"height_m": 2.8
+},
+"Banksia neoanglica": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (10); tree (2)",
+"height_m": 2
+},
+"Banksia oblongifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (9); tree (1)",
+"height_m": 1.4
+},
+"Banksia occidentalis": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (6); tree (5)",
+"height_m": 2.7
+},
+"Banksia ornata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7); tree (1)",
+"height_m": 2.1
+},
+"Banksia paludosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (17)",
+"height_m": 1.4
+},
+"Banksia penicillata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6); tree (1)",
+"height_m": 2.4
+},
+"Banksia petiolaris": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": null
+},
+"Banksia pilostylis": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (8); tree (1)",
+"height_m": 2.1
+},
+"Banksia plagiocarpa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3); tree (1)",
+"height_m": 5
+},
+"Banksia robur": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7); tree (1)",
+"height_m": 1.7
+},
+"Banksia serrata": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (8); tree (10)",
+"height_m": 6.3
+},
+"Banksia speciosa": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (7); tree (3)",
+"height_m": 3.5
+},
+"Banksia spinulosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (36); tree (5)",
+"height_m": 2
+},
+"Banksia spinulosa 'Birthday Candles'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (36); tree (5)",
+"height_m": 2
+},
+"Banksia squarrosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (12)",
+"height_m": 2.8
+},
+"Bauera rubioides": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (14)",
+"height_m": 0.93
+},
+"Beaufortia decussata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 2
+},
+"Billardiera lehmanniana": {
+"group": "Climber",
+"suggested": "Climber",
+"reviewed": false,
+"described": "climber (1); climber woody (2); shrub (2)",
+"height_m": 0.74
+},
+"Blandfordia grandiflora": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "graminoid (1); herb (4)",
+"height_m": 0.73
+},
+"Boronia heterophylla": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 1.6
+},
+"Boronia microphylla": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 0.59
+},
+"Boronia muelleri": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (8); tree (3)",
+"height_m": 2.4
+},
+"Boronia muelleri 'Sunset Serenade'": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (8); tree (3)",
+"height_m": 2.4
+},
+"Boronia pinnata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (17)",
+"height_m": 1
+},
+"Brachychiton rupestris": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "tree (6)",
+"height_m": 12.5
+},
+"Brachyscome formosa": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (4)",
+"height_m": 0.13
+},
+"Brachyscome multifida": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (13); subshrub (3)",
+"height_m": 0.27
+},
+"Brachyscome multifida 'Breakoday'": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (13); subshrub (3)",
+"height_m": 0.27
+},
+"Buckinghamia celsissima": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "tree (4)",
+"height_m": 8.2
+},
+"Bulbine glauca": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (5)",
+"height_m": 0.59
+},
+"Bursaria spinosa": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (39); tree (20)",
+"height_m": 2.6
+},
+"Callicoma serratifolia": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (3); tree (12)",
+"height_m": 6.2
+},
+"Callistemon brachyandrus": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (7); tree (5)",
+"height_m": 2.7
+},
+"Callistemon chisholmii": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (2); tree (1)",
+"height_m": 2.4
+},
+"Callistemon citrinus": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (10)",
+"height_m": 2.2
+},
+"Callistemon citrinus 'Splendens'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (10)",
+"height_m": 2.2
+},
+"Callistemon comboynensis": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5); tree (1)",
+"height_m": 1.3
+},
+"Callistemon montanus": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (4); tree (3)",
+"height_m": 3.6
+},
+"Callistemon pachyphyllus 'Smoked Salmon'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 1.2
+},
+"Callistemon recurvus": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (2); tree (5)",
+"height_m": 3.8
+},
+"Callistemon salignus": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (5); tree (6)",
+"height_m": 4.9
+},
+"Callistemon subulatus": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (11)",
+"height_m": 1.1
+},
+"Callistemon viminalis": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (6); tree (8)",
+"height_m": 4.7
+},
+"Calostemma purpureum": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (8)",
+"height_m": 0.38
+},
+"Calothamnus quadrifidus": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (36)",
+"height_m": 1.9
+},
+"Calothamnus tuberosus": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 2
+},
+"Ceratopetalum gummiferum": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (6); tree (3)",
+"height_m": 4
+},
+"Chamelaucium uncinatum 'Purple Pride'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 2.1
+},
+"Chorizema cordatum": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.1
+},
+"Chrysocephalum apiculatum": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (94)",
+"height_m": 0.32
+},
+"Chrysocephalum semiamplexicaule": {
+"group": "Not classified",
+"suggested": "Not classified",
+"reviewed": false,
+"described": "none",
+"height_m": null
+},
+"Coleus argentatus": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3); subshrub (1)",
+"height_m": 0.62
+},
+"Commersonia magniflora": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (8)",
+"height_m": 1.7
+},
+"Coronidium elatum": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "herb (3); shrub (6); subshrub (12)",
+"height_m": 1.1
+},
+"Correa alba": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (22)",
+"height_m": 1.2
+},
+"Correa baeuerlenii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.8
+},
+"Correa glabra": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (22)",
+"height_m": 1.5
+},
+"Correa lawrenceana": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (36); tree (27)",
+"height_m": 2.3
+},
+"Correa pulchella": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1
+},
+"Correa pulchella 'Pink Mist'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1
+},
+"Correa reflexa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (51)",
+"height_m": 0.84
+},
+"Corymbia ficifolia": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "mallee (1); tree (5)",
+"height_m": 6.7
+},
+"Corymbia ficifolia 'Dwarf Orange'": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "mallee (1); tree (5)",
+"height_m": 6.7
+},
+"Crinum pedunculatum": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "geophyte (1); herb (3)",
+"height_m": 0.96
+},
+"Crowea exalata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "herb (4); shrub (20)",
+"height_m": 0.73
+},
+"Crowea saligna": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5); subshrub (1)",
+"height_m": 0.77
+},
+"Cuttsia viburnea": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (2); tree (4)",
+"height_m": 3.8
+},
+"Cymbidium suave": {
+"group": "Orchid",
+"suggested": "Herb",
+"reviewed": true,
+"described": "herb (6)",
+"height_m": 0.4
+},
+"Dampiera lanceolata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "herb (4); shrub (5); subshrub (9)",
+"height_m": 0.82
+},
+"Dampiera linearis": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (6)",
+"height_m": 0.33
+},
+"Dampiera purpurea": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "herb (2); shrub (8); subshrub (3)",
+"height_m": 0.74
+},
+"Dampiera salahae": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (3); shrub (2)",
+"height_m": 0.35
+},
+"Dampiera stricta": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "herb (3); shrub (7); subshrub (5)",
+"height_m": 0.4
+},
+"Dampiera sylvestris": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "herb (2); subshrub (2)",
+"height_m": 0.57
+},
+"Daviesia horrida": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7)",
+"height_m": 1.3
+},
+"Dendrobium falcorostrum": {
+"group": "Orchid",
+"suggested": "Herb",
+"reviewed": true,
+"described": "herb (3)",
+"height_m": null
+},
+"Dendrobium kingianum": {
+"group": "Orchid",
+"suggested": "Herb",
+"reviewed": true,
+"described": "herb (7)",
+"height_m": 0.15
+},
+"Dendrobium speciosum": {
+"group": "Orchid",
+"suggested": "Herb",
+"reviewed": true,
+"described": "herb (17)",
+"height_m": 0.26
+},
+"Dicksonia antarctica": {
+"group": null,
+"suggested": null,
+"reviewed": false,
+"described": "fern (8); palmoid (5); shrub (1); tree (1)",
+"height_m": 3.1
+},
+"Dietes robinsoniana": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (3)",
+"height_m": 1.5
+},
+"Doryanthes excelsa": {
+"group": "Rosette tree",
+"suggested": "Herb",
+"reviewed": true,
+"described": "basal large (3); herb (2); shrub (1)",
+"height_m": 2.5
+},
+"Dracophyllum desgrazii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": true,
+"described": "shrub (3); tree (1)",
+"height_m": 3.3
+},
+"Dracophyllum macranthum": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (2)",
+"height_m": 1.2
+},
+"Epacris calvertiana": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 0.73
+},
+"Epacris impressa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (10)",
+"height_m": 0.67
+},
+"Epacris longiflora": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 0.88
+},
+"Epacris longiflora 'Nectar Pink'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 0.88
+},
+"Epacris purpurascens": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (9)",
+"height_m": 1.1
+},
+"Epacris reclinata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (2)",
+"height_m": 0.42
+},
+"Eremaea pauciflora": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (17)",
+"height_m": 1.3
+},
+"Eremophila alternifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7)",
+"height_m": 1.8
+},
+"Eremophila bowmanii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (11)",
+"height_m": 1.1
+},
+"Eremophila calorhabdos": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 2
+},
+"Eremophila christophori": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 1.6
+},
+"Eremophila dalyana": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (3); tree (3)",
+"height_m": 2
+},
+"Eremophila drummondii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 1.1
+},
+"Eremophila glabra": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (54)",
+"height_m": 0.99
+},
+"Eremophila maculata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (19)",
+"height_m": 0.97
+},
+"Eremophila microtheca": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 1.2
+},
+"Eremophila nivea": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 1.3
+},
+"Eremophila oldfieldii": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (10); tree (7)",
+"height_m": 2.8
+},
+"Eremophila oppositifolia": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "palmoid (1); shrub (18); tree (11)",
+"height_m": 2.4
+},
+"Eremophila racemosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 1.1
+},
+"Eremophila subfloccosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (12)",
+"height_m": 0.67
+},
+"Eremophila warnesii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.35
+},
+"Eremophila youngii": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (7); tree (4)",
+"height_m": 2.1
+},
+"Eriostemon australasius": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (14)",
+"height_m": 1.1
+},
+"Eucalyptus caesia": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "mallee (8); tree (4)",
+"height_m": 7.5
+},
+"Eucalyptus curtisii": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "mallee (2); tree (3)",
+"height_m": 3.8
+},
+"Eucalyptus gregsoniana": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "mallee (4); tree (8)",
+"height_m": 3.1
+},
+"Eucalyptus lansdowneana": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "mallee (2); tree (3)",
+"height_m": 5.4
+},
+"Eucalyptus macrocarpa": {
+"group": "Shrub",
+"suggested": "Tree",
+"reviewed": true,
+"described": "mallee (10)",
+"height_m": 2.6
+},
+"Eucryphia wilkiei": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 3
+},
+"Gastrolobium celsianum": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 1.1
+},
+"Goodenia heterophylla": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (23); subshrub (1)",
+"height_m": 0.28
+},
+"Gossypium sturtianum": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (11)",
+"height_m": 1.6
+},
+"Grevillea acanthifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (19)",
+"height_m": 1.2
+},
+"Grevillea albiflora": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (4); tree (4)",
+"height_m": 4.3
+},
+"Grevillea asteriscosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 1.2
+},
+"Grevillea barklyana": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (4); tree (5)",
+"height_m": 4.2
+},
+"Grevillea baueri": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (15)",
+"height_m": 0.71
+},
+"Grevillea beadleana": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 1.4
+},
+"Grevillea corrugata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 1.7
+},
+"Grevillea dielsiana": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 1.3
+},
+"Grevillea diminuta": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 0.54
+},
+"Grevillea dimorpha": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 1.2
+},
+"Grevillea flexuosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 1.9
+},
+"Grevillea floribunda": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (13)",
+"height_m": 0.96
+},
+"Grevillea iaspicula": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.3
+},
+"Grevillea irrasa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (14)",
+"height_m": 2.2
+},
+"Grevillea jephcottii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (9)",
+"height_m": 1.8
+},
+"Grevillea johnsonii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 2.6
+},
+"Grevillea juniperina": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (32)",
+"height_m": 0.83
+},
+"Grevillea lanigera": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7)",
+"height_m": 0.61
+},
+"Grevillea lavandulacea": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (16)",
+"height_m": 0.54
+},
+"Grevillea leptobotrys": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 0.2
+},
+"Grevillea longifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 2.6
+},
+"Grevillea manglesii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (12)",
+"height_m": 1.9
+},
+"Grevillea maxwellii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.5
+},
+"Grevillea monticola": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.92
+},
+"Grevillea rhyolitica": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (11)",
+"height_m": 1.7
+},
+"Grevillea ripicola": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.7
+},
+"Grevillea robusta": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "tree (8)",
+"height_m": 11.6
+},
+"Grevillea rosmarinifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (20)",
+"height_m": 1
+},
+"Grevillea rosmarinifolia 'Rosy Posy'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (20)",
+"height_m": 1
+},
+"Grevillea sericea": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (23)",
+"height_m": 1.1
+},
+"Grevillea speciosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (14)",
+"height_m": 1.1
+},
+"Grevillea triloba": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 1.2
+},
+"Grevillea tripartita": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (10)",
+"height_m": 1.7
+},
+"Grevillea vestita": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (10)",
+"height_m": 1.5
+},
+"Grevillea wilkinsonii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.7
+},
+"Grevillea wilsonii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 0.7
+},
+"Guichenotia ledifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.2
+},
+"Hakea archaeoides": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (3); tree (2)",
+"height_m": 6
+},
+"Hakea bakeriana": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.2
+},
+"Hakea clavata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 0.82
+},
+"Hakea corymbosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (10)",
+"height_m": 1.1
+},
+"Hakea cristata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 2.2
+},
+"Hakea cycloptera": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.67
+},
+"Hakea drupacea": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (7); tree (3)",
+"height_m": 1.9
+},
+"Hakea francisiana": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (5); tree (4)",
+"height_m": 3.8
+},
+"Hakea laurina": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (16); tree (6)",
+"height_m": 4.3
+},
+"Hakea macraeana": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (6); tree (4)",
+"height_m": 3.2
+},
+"Hakea obtusa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.8
+},
+"Hakea petiolaris": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (17); tree (10)",
+"height_m": 3.9
+},
+"Hakea purpurea": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 1.1
+},
+"Hakea recurva": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (10); tree (2)",
+"height_m": 3
+},
+"Hakea scoparia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (12); tree (2)",
+"height_m": 2
+},
+"Hakea varia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6); tree (2)",
+"height_m": 2
+},
+"Hakea verrucosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 1.8
+},
+"Halgania anagalloides": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.24
+},
+"Halgania cyanea": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (16); subshrub (2)",
+"height_m": 0.34
+},
+"Hardenbergia comptoniana": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "climber (3); climber herbaceous (1); climber woody (2); shrub (7)",
+"height_m": null
+},
+"Hardenbergia violacea": {
+"group": "Climber",
+"suggested": "Climber",
+"reviewed": false,
+"described": "climber (16); climber herbaceous (4); herb (1); shrub (3); subshrub (4)",
+"height_m": 0.54
+},
+"Helmholtzia glaberrima": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (3)",
+"height_m": 1.3
+},
+"Hemiandra pungens": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 0.2
+},
+"Hibbertia empetrifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (17); subshrub (2)",
+"height_m": 0.34
+},
+"Hibbertia kaputarensis": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (2)",
+"height_m": 0.53
+},
+"Hibbertia pedunculata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 0.34
+},
+"Hibbertia saligna": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.3
+},
+"Hibbertia scandens": {
+"group": "Climber",
+"suggested": "Climber",
+"reviewed": false,
+"described": "climber (10); climber herbaceous (6); climber woody (8); shrub (2)",
+"height_m": 0.56
+},
+"Hibbertia serpyllifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "herb (1); shrub (8); subshrub (1)",
+"height_m": 0.44
+},
+"Hibbertia stellaris": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.45
+},
+"Hibbertia vestita": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (9)",
+"height_m": 0.25
+},
+"Hibiscus divaricatus": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 2.6
+},
+"Hibiscus heterophyllus": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (8); tree (7)",
+"height_m": 2.7
+},
+"Hibiscus splendens": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (4); tree (5)",
+"height_m": 3
+},
+"Homoranthus darwinioides": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 1
+},
+"Homoranthus flavescens": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 0.58
+},
+"Homoranthus prolixus": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.49
+},
+"Hybanthus floribundus": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "herb (11); shrub (22)",
+"height_m": 0.61
+},
+"Hymenosporum flavum": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (2); tree (11)",
+"height_m": 5.5
+},
+"Hypocalymma angustifolium": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (13)",
+"height_m": 0.85
+},
+"Hypocalymma xanthopetalum": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.37
+},
+"Indigofera australis": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (22)",
+"height_m": 1.3
+},
+"Isopogon anemonifolius": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (9)",
+"height_m": 0.82
+},
+"Isopogon asper": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.61
+},
+"Isopogon cuneatus": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 1.6
+},
+"Isotoma axillaris": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (5)",
+"height_m": 0.33
+},
+"Jacksonia scoparia": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (5); tree (5)",
+"height_m": 2.4
+},
+"Jasminum suavissimum": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "climber herbaceous (1); climber woody (1); shrub (3); subshrub (2)",
+"height_m": 0.54
+},
+"Kennedia retrorsa": {
+"group": "Climber",
+"suggested": "Climber",
+"reviewed": false,
+"described": "climber (1); climber herbaceous (2)",
+"height_m": null
+},
+"Kunzea ambigua": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (12); tree (1)",
+"height_m": 2
+},
+"Kunzea pulchella": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7)",
+"height_m": 2
+},
+"Labichea lanceolata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (13)",
+"height_m": 1.7
+},
+"Lambertia formosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7)",
+"height_m": 1.5
+},
+"Lambertia inermis": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (11); tree (5)",
+"height_m": 3.6
+},
+"Lechenaultia biloba": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "herb (1); shrub (5); subshrub (2)",
+"height_m": 0.47
+},
+"Lechenaultia formosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5); subshrub (2)",
+"height_m": 0.16
+},
+"Leptospermum amboinense": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "tree (2)",
+"height_m": 3.7
+},
+"Leptospermum brevipes": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7); tree (2)",
+"height_m": 3
+},
+"Leptospermum polygalifolium": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (32); tree (17)",
+"height_m": 2.1
+},
+"Leptospermum spectabile": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (2)",
+"height_m": 3
+},
+"Leptospermum squarrosum": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7)",
+"height_m": 1.9
+},
+"Leucopogon microphyllus": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (25)",
+"height_m": 0.6
+},
+"Logania albiflora": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (14); tree (2)",
+"height_m": 1.9
+},
+"Lomandra leucocephala": {
+"group": "Grass or mat-rush",
+"suggested": "Grass or mat-rush",
+"reviewed": false,
+"described": "graminoid (2); herb (4); tussock (12)",
+"height_m": 0.42
+},
+"Lomatia tinctoria": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.93
+},
+"Lythrum salicaria": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (8)",
+"height_m": 1
+},
+"Melaleuca fulgens": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (19)",
+"height_m": 1.3
+},
+"Melaleuca fulgens 'Hot Pink'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (19)",
+"height_m": 1.3
+},
+"Melaleuca linariifolia": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (9); tree (10)",
+"height_m": 5.1
+},
+"Melaleuca radula": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 1.4
+},
+"Melaleuca spathulata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 0.98
+},
+"Melaleuca thymifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7)",
+"height_m": 0.71
+},
+"Micromyrtus ciliata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (10)",
+"height_m": 0.69
+},
+"Muehlenbeckia axillaris": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7); subshrub (2)",
+"height_m": 0.05
+},
+"Myoporum parvifolium": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7)",
+"height_m": 0.19
+},
+"Olearia argophylla": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (5); tree (8)",
+"height_m": 4.1
+},
+"Olearia astroloba": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "herb (1); shrub (5)",
+"height_m": 0.63
+},
+"Olearia phlogopappa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (43)",
+"height_m": 1.1
+},
+"Orthrosanthus multiflorus": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (6)",
+"height_m": 0.48
+},
+"Pandorea jasminoides": {
+"group": "Climber",
+"suggested": "Climber",
+"reviewed": false,
+"described": "climber herbaceous (3); climber woody (5)",
+"height_m": null
+},
+"Pandorea pandorana": {
+"group": "Climber",
+"suggested": "Climber",
+"reviewed": false,
+"described": "climber (10); climber herbaceous (7); climber woody (11); shrub (3)",
+"height_m": 3.4
+},
+"Pelargonium rodneyanum": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (8)",
+"height_m": 0.3
+},
+"Persoonia acerosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 1.1
+},
+"Persoonia chamaepitys": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 0.19
+},
+"Persoonia pinifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7)",
+"height_m": 2.4
+},
+"Phebalium squamulosum": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (45); tree (6)",
+"height_m": 1.3
+},
+"Phebalium whitei": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (2)",
+"height_m": 0.91
+},
+"Philotheca myoporoides": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (36); tree (7)",
+"height_m": 1.2
+},
+"Philotheca verrucosa 'J. Semmens'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7); subshrub (2)",
+"height_m": 0.81
+},
+"Pilidiostigma rhytispermum": {
+"group": "Shrub",
+"suggested": "Tree",
+"reviewed": true,
+"described": "shrub (2); tree (4)",
+"height_m": 2.4
+},
+"Pimelea ferruginea 'Magenta Mist'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.2
+},
+"Platylobium formosum": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (12); subshrub (2)",
+"height_m": 0.89
+},
+"Platysace lanceolata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (8); subshrub (1)",
+"height_m": 0.76
+},
+"Podolobium aciculiferum": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 2
+},
+"Pomaderris intermedia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (9)",
+"height_m": 2
+},
+"Prostanthera lasianthos": {
+"group": "Tree",
+"suggested": "Tree or shrub",
+"reviewed": true,
+"described": "shrub (12); tree (8)",
+"height_m": 3.3
+},
+"Prostanthera magnifica": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 1.1
+},
+"Prostanthera phylicifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 0.87
+},
+"Prostanthera porcata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.5
+},
+"Prostanthera rotundifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 1.6
+},
+"Ptilotus manglesii": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (5)",
+"height_m": 0.18
+},
+"Ptilotus obovatus": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "herb (5); shrub (10); subshrub (3)",
+"height_m": 0.48
+},
+"Ranunculus collinus": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (6)",
+"height_m": 0.1
+},
+"Rhodanthe anthemoides": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (8)",
+"height_m": 0.29
+},
+"Rhodanthe chlorocephala": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (9)",
+"height_m": 0.15
+},
+"Rhododendron lochiae": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.8
+},
+"Ricinocarpos bowmanii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.7
+},
+"Sannantha pluriflora": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (7); tree (2)",
+"height_m": 2.3
+},
+"Sarcochilus falcatus": {
+"group": "Orchid",
+"suggested": "Herb",
+"reviewed": true,
+"described": "herb (5)",
+"height_m": 0.1
+},
+"Scaevola aemula": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (10)",
+"height_m": 0.33
+},
+"Scaevola albida": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (11); subshrub (4)",
+"height_m": 0.3
+},
+"Scaevola calliptera": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (6)",
+"height_m": 0.33
+},
+"Scaevola phlebopetala": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (3)",
+"height_m": 0.21
+},
+"Scaevola ramosissima": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (14)",
+"height_m": 0.33
+},
+"Senecio linearifolius": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (41); shrub (2); subshrub (20)",
+"height_m": 1.2
+},
+"Senna artemisioides": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (115); tree (6)",
+"height_m": 1.4
+},
+"Solanum sturtianum": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (8); subshrub (1)",
+"height_m": 1.1
+},
+"Spyridium burragorang": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (2)",
+"height_m": 0.74
+},
+"Spyridium scortechinii": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (5)",
+"height_m": 0.58
+},
+"Stenocarpus angustifolius": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (2); tree (2)",
+"height_m": 3.3
+},
+"Styphelia nesophila": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.26
+},
+"Swainsona formosa": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (6)",
+"height_m": 0.16
+},
+"Swainsona galegifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "herb (2); shrub (5); subshrub (1)",
+"height_m": 0.76
+},
+"Syzygium australe": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (4); tree (9)",
+"height_m": 6.6
+},
+"Telopea mongaensis": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6); tree (1)",
+"height_m": 2.2
+},
+"Telopea speciosissima": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 2
+},
+"Telopea speciosissima 'Corroboree'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 2
+},
+"Telopea speciosissima 'Wirrimbirra White'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 2
+},
+"Templetonia retusa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (9)",
+"height_m": 1.5
+},
+"Tetratheca ciliata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (11)",
+"height_m": 0.49
+},
+"Tetratheca thymifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (8)",
+"height_m": 0.38
+},
+"Teucrium argutum": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": true,
+"described": "herb (2)",
+"height_m": 0.31
+},
+"Thelionema grande": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (4)",
+"height_m": 0.79
+},
+"Thomasia petalocalyx": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 0.74
+},
+"Thryptomene denticulata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": true,
+"described": "shrub (2)",
+"height_m": 0.94
+},
+"Thryptomene saxicola": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 0.82
+},
+"Thryptomene saxicola 'Pink Lace'": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 0.82
+},
+"Triodia scariosa": {
+"group": "Grass or mat-rush",
+"suggested": "Grass or mat-rush",
+"reviewed": false,
+"described": "graminoid (8); herb (5); hummock (4); shrub (1); tussock (8)",
+"height_m": 0.62
+},
+"Veronica perfoliata": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (6); shrub (3); subshrub (1)",
+"height_m": 0.66
+},
+"Verticordia chrysantha": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 0.57
+},
+"Verticordia galeata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.66
+},
+"Verticordia pennigera": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.36
+},
+"Verticordia plumosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (34)",
+"height_m": 0.61
+},
+"Vesselowskya rubifolia": {
+"group": "Tree",
+"suggested": "Tree",
+"reviewed": false,
+"described": "shrub (2); tree (4)",
+"height_m": 5.1
+},
+"Viola hederacea": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (35)",
+"height_m": 0.1
+},
+"Wahlenbergia gloriosa": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (6)",
+"height_m": 0.22
+},
+"Westringia glabra": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (8)",
+"height_m": 1.3
+},
+"Westringia longifolia": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.2
+},
+"Woollsia pungens": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (6)",
+"height_m": 0.81
+},
+"Xanthorrhoea glauca": {
+"group": "Rosette tree",
+"suggested": "Rosette tree",
+"reviewed": false,
+"described": "herb (8); palmoid (3); shrub (4)",
+"height_m": 1.6
+},
+"Xanthorrhoea johnsonii": {
+"group": "Rosette tree",
+"suggested": "Rosette tree",
+"reviewed": false,
+"described": "herb (3); palmoid (1); shrub (3)",
+"height_m": 1.3
+},
+"Xerochrysum bracteatum": {
+"group": "Herb",
+"suggested": "Herb",
+"reviewed": false,
+"described": "herb (20); shrub (1)",
+"height_m": 0.6
+},
+"Zieria adenophora": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (3)",
+"height_m": 0.85
+},
+"Zieria arborescens": {
+"group": "Tree or shrub",
+"suggested": "Tree or shrub",
+"reviewed": false,
+"described": "shrub (19); tree (19)",
+"height_m": 3.3
+},
+"Zieria formosa": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 1.5
+},
+"Zieria prostrata": {
+"group": "Shrub",
+"suggested": "Shrub",
+"reviewed": false,
+"described": "shrub (4)",
+"height_m": 0.21
+}
+}

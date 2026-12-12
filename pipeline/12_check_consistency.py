@@ -49,6 +49,18 @@ REQUIRED = {
     "handover_step": ["analysis", "report"],
     "sentence_rule": ["about", "analysis", "report"],
     "n_used": ["extraction", "analysis", "report"],
+    "sentence_groups": ["about", "analysis", "report"],
+    "sentence_1970s": ["about", "analysis", "report"],
+    "grp_tree_trend_ci": ["analysis", "report"],
+    "grp_shrub_trend_ci": ["analysis", "report"],
+    "grp_herb_deg_ci": ["analysis", "report"],
+    "h70_warmth_ci": ["analysis", "report"],
+    "h70_diff_ci": ["analysis", "report"],
+    "h70_diff_b_ci": ["analysis", "report"],
+    "h70_joined_ci": ["analysis", "report"],
+    "h70_trimmed_ci": ["analysis", "report"],
+    "h70_dropone": ["analysis", "report"],
+    "h70_n_rows": ["about", "analysis", "report"],
 }
 # ---- wording that must never come back ---------------------------------------------------------------
 FORBIDDEN = [
@@ -56,6 +68,8 @@ FORBIDDEN = [
     r"about 11 pages", r"2009, 2013 and 2023", r"\bNaN\b", r"\bundefined\b", r"\bnull\b", r"\bInfinity\b",
     r"couldn't be drawn",                        # a Findings section failed (see safely() in index.html)
     r"Couldn't load the data files",
+    r"Dicksonia antarctica",                     # tree fern: not a flowering plant, removed from the analysis
+    r"Grevillia (lanigera|dielsiana)",           # misspelt records now joined to Grevillea
 ]
 PAGES = ["about", "extraction", "analysis", "check"]
 

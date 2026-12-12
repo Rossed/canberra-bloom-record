@@ -10,6 +10,8 @@ python3 pipeline/09_fff_download.py
 python3 pipeline/10_fff_extract.py
 python3 pipeline/05_taxonomy.py
 python3 pipeline/06_analysis.py
+python3 pipeline/13_1970s_records.py   # 1974-81 weekly records (needs data/1970s/original.xlsx to rebuild)
+python3 pipeline/14_groups_1970s.py     # trees/shrubs/herbs and the 1970s comparison
 python3 pipeline/07_site_data.py
 [ -n "$(ls validation/*.json 2>/dev/null)" ] && python3 pipeline/08_apply_validation.py || true
 python3 pipeline/11_report.py

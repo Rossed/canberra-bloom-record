@@ -120,6 +120,9 @@ def build_facts(A=None, D=None):
                   f"abbreviated genera such as “H. suaveolens” ({n(excl.get('genus abbreviated in the leaflet (not printed in full)', 0))}), hybrids ({n(excl.get('hybrid (not analysed)', 0))}) "
                   f"and names the Atlas of Living Australia doesn't recognise ({n(excl.get('name not recognised by the Atlas of Living Australia', 0))}).",
              count=f"{f['n_used']} used"),
+        dict(group="Which records count", title="Ferns, conifers and cycads are left out",
+             rule="These plants have no flowers. Leaflets feature them for their foliage, cones or form (for example the Wollemi pine and the soft tree fern), so their mentions are not treated as flowering.",
+             count=f"{n(excl.get('not a flowering plant (fern, conifer or cycad)', 0))} records"),
         dict(group="Which records count", title="Fruit and foliage mentions are left out",
              rule="If the text about a plant describes only fruit, seeds, cones or foliage and no flowers, the record is not treated as flowering. This is judged by keywords, so a few may be misclassified.",
              count=f"{n(fruit)} left out"),
@@ -131,8 +134,8 @@ def build_facts(A=None, D=None):
              count=f"{n(sum(p_.get('mentions', 1) - 1 for r in D for p_ in r['plants']))} repeats merged"),
         # --- reading names
         dict(group="Reading the names", title="Spelling and line-break repairs",
-             rule="Names split across lines (“Leptosper- mum”), run together (“Banksiarepens”), or carrying stray punctuation are re-joined. Misspellings (“Grevillia”) are corrected to the closest name the Atlas of Living Australia recognises.",
-             count=f"{n(sum(1 for r, p_ in used if p_.get('match_type') == 'fuzzyMatch'))} spellings corrected"),
+             rule="Names split across lines (“Leptosper- mum”), run together (“Banksiarepens”), or carrying stray punctuation are re-joined. Misspellings are corrected to the closest name the Atlas of Living Australia recognises; where the Atlas doesn't recognise a misspelt genus (“Grevillia”, “Eremphila”), the closest genus printed correctly elsewhere in the leaflets is used. Matches to animals with the same spelling are rejected.",
+             count=f"{n(sum(1 for r, p_ in used if p_.get('spelling_fixed')))} spellings corrected"),
         dict(group="Reading the names", title="Old names mapped to current names",
              rule="Names are converted to the currently accepted species using the Atlas of Living Australia (e.g. Bracteantha bracteata → Xerochrysum bracteatum). A few mappings may be misapplied; they can be reviewed on the Check accuracy page.",
              count=f"{n(sum(1 for r, p_ in used if p_.get('renamed')))} records renamed"),
@@ -182,6 +185,59 @@ def build_facts(A=None, D=None):
         dict(group="Statistics", title="Many plants tested at once",
              rule="With hundreds of plants tested, some will look significant by chance. q values correct for this; single-plant results are treated as leads, not findings.",
              count="—"),
+    ]
+    # ---- plant groups and the 1970s records (14_groups_1970s.py)
+    GR = json.load(open(os.path.join(ROOT, "site", "data", "groups.json")))
+    HI = json.load(open(os.path.join(ROOT, "site", "data", "history.json")))
+    g_ = {e["group"]: e for e in GR["groups"]}
+    days = lambda x: f"{abs(x):.1f}"
+    ci_ = lambda e: rng(e["lo"], e["hi"])
+    f["groups_n_main"] = str(sum(1 for e in GR["groups"] if e["enough"]))
+    f["groups_n_reviewed"] = str(GR["n_reviewed"])
+    f["groups_min"] = str(GR["min_group"])
+    for nm, k in (("Tree", "tree"), ("Shrub", "shrub"), ("Herb", "herb"), ("Tree or shrub", "treeshrub")):
+        e = g_[nm]
+        f[f"grp_{k}_n"] = str(e["n"]); f[f"grp_{k}_trend"] = sgn(e["trend"]["est"]); f[f"grp_{k}_trend_ci"] = ci_(e["trend"])
+        f[f"grp_{k}_deg"] = sgn(e["per_degree"]["est"]); f[f"grp_{k}_deg_ci"] = ci_(e["per_degree"])
+    hs = GR["comparisons"]["Herb vs Shrub"]["per_degree"]; ts = GR["comparisons"]["Tree vs Shrub"]["per_degree"]
+    f["grp_herb_vs_shrub_p"] = f"{hs['p']:.2f}" if hs["p"] >= .01 else "<0.01"
+    f["grp_tree_vs_shrub_deg"] = f"{abs(ts['est']):.1f}"
+    f["sentence_groups"] = (f"Trees and shrubs respond to warmth by about the same amount: {days(g_['Tree']['per_degree']['est'])} and {days(g_['Shrub']['per_degree']['est'])} days earlier per °C. "
+                            f"Herbs have also moved earlier over the years ({days(g_['Herb']['trend']['est'])} days per decade), but their timing barely follows warm spells "
+                            f"({days(g_['Herb']['per_degree']['est'])} days per °C), so something other than warmth is probably moving them.")
+    M, MB = HI["modes"]["strict"], HI["modes"]["blankN"]
+    w, wb = M["warmth"]["60"], MB["warmth"]["60"]
+    f["h70_span"] = "1974–1981"
+    f["h70_n_plants"] = str(M["n_plants"]); f["h70_n_plants_b"] = str(MB["n_plants"])
+    f["h70_diff"] = days(M["diff"]["est"]); f["h70_diff_ci"] = ci_(M["diff"]); f["h70_diff_b"] = days(MB["diff"]["est"]); f["h70_diff_b_ci"] = ci_(MB["diff"])
+    f["h70_warmth"] = days(w["est"]); f["h70_warmth_ci"] = ci_(w); f["h70_warmth_b"] = days(wb["est"]); f["h70_warmth_b_ci"] = ci_(wb)
+    f["h70_warmth_plants"] = str(w["n_plants"]); f["h70_warmth_plants_b"] = str(wb["n_plants"])
+    f["h70_dropone"] = f"{days(max(w['drop_one']))}–{days(min(w['drop_one']))}"
+    f["h70_joined"] = sgn(M["joined"]["est"]); f["h70_joined_ci"] = ci_(M["joined"])
+    f["h70_leaf_only"] = sgn(M["leaflets_only"]["est"]); f["h70_leaf_only_ci"] = ci_(M["leaflets_only"])
+    f["h70_last_gap"] = f"{abs(M['last_gap']['est']):.0f}"
+    f["h70_trimmed"] = days(M["diff_trimmed"]["est"]); f["h70_trimmed_ci"] = ci_(M["diff_trimmed"])
+    f["h70_cooler"] = f"{HI['cooler_by']:.1f} °C"
+    f["h70_n_named"] = f"{HI['n_named']:,}"; f["h70_n_rows"] = f"{HI['n_rows']:,}"; f["h70_n_F"] = f"{HI['n_F']:,}"
+    f["sentence_1970s"] = (f"Weekly records kept by Gardens volunteers in {f['h70_span']} tell the same story: within those eight years, plants flowered about "
+                           f"{f['h70_warmth']} days earlier for each degree of extra warmth. Compared with those records, the leaflets now put plants about "
+                           f"{abs(M['diff']['est']):.0f} days earlier, but the two were kept in different ways, so that comparison is only a hint.")
+    f["assumptions"] += [
+        dict(group="Plant groups", title="Groups come from published descriptions, checked by hand",
+             rule="Each plant is grouped as a tree, shrub, herb, climber, orchid or rosette tree using how botanists describe it in the AusTraits database, then checked by a reviewer familiar with the Gardens. Cultivars take the group of their wild species. Plants described as both tree and shrub form their own group.",
+             count=f"{GR['n_changed']} of {GR['n_plants']} plants regrouped by the reviewer"),
+        dict(group="Plant groups", title="Small groups are shown but not interpreted",
+             rule=f"Groups with fewer than {GR['min_group']} plants (climbers, orchids, rosette trees, grasses) are listed, but too few to say how the group is changing.",
+             count=f"{sum(e['n'] for e in GR['groups'] if not e['enough'])} plants"),
+        dict(group="The 1970s records", title="Same name rule as the leaflets",
+             rule="A 1970s record is used only if the genus and a plain species name were both recorded. Hybrids are left out, as are cards whose year wasn't recorded.",
+             count=f"{HI['n_named']:,} of {HI['n_rows']:,} plants"),
+        dict(group="The 1970s records", title="Blank weeks are read two ways",
+             rule="The volunteers marked each week N (not flowering), B (bud) or F (flowering), but many weeks are blank, which may mean not looked at or not flowering. The main reading counts a flowering spell only if a not-flowering or bud mark falls within two weeks either side. The second reading treats blanks as not flowering. Both are shown.",
+             count=f"{M['n_plants']} and {MB['n_plants']} plants compared"),
+        dict(group="The 1970s records", title="Weeks dated to the middle of each quarter-month",
+             rule="The sheets have four columns per month, not calendar weeks, so each column is dated to the middle of its quarter of the month. Weeks when almost nothing was recorded anywhere in the Gardens are treated as unrecorded.",
+             count=f"{sum(n for _, n in HI['gap_years'])} weeks unrecorded"),
     ]
     # plain-language sentences shared word-for-word by the front page, the Findings summary and the report summary
     f["sentence_shift"] = f"The plants in the Gardens now flower about {f['shift_abs_round']} days earlier per decade than in 1997, roughly {f['shift_total_words']} over the whole period."

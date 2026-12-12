@@ -33,6 +33,8 @@ A = json.load(open(os.path.join(ROOT, "site", "data", "analysis.json")))
 import sys; sys.path.insert(0, os.path.join(ROOT, "pipeline"))
 from facts import build_facts
 FX = build_facts()  # shared headline figures and sentences (same wording as the website)
+GR = json.load(open(os.path.join(ROOT, "site", "data", "groups.json")))
+HI = json.load(open(os.path.join(ROOT, "site", "data", "history.json")))
 D = json.load(open(os.path.join(ROOT, "data", "brochures.json")))
 C, R, S = A["community"], A["community"]["robustness"], A["species"]
 LY = A["last_full_year"]
@@ -297,6 +299,20 @@ def chart_window():
     return fig_to_image(fig, 82)
 
 
+def chart_groups():
+    G = [e for e in GR["groups"] if e["enough"]][::-1]
+    fig, axs = plt.subplots(1, 2, figsize=(7.2, 2.2), sharey=True)
+    for ax, k, lab in ((axs[0], "trend", "change in flowering time, days per decade"), (axs[1], "per_degree", "days earlier (−) or later (+) per °C warmer")):
+        for i, e in enumerate(G):
+            ax.plot([e[k]["lo"], e[k]["hi"]], [i, i], color=ACCENT, lw=6, alpha=0.3, solid_capstyle="round")
+            ax.plot(e[k]["est"], i, "o", color=INK, ms=5.5, mec="white", mew=1)
+        ax.axvline(0, color=INK3, lw=0.6); ax.grid(axis="y", visible=False)
+        style_ax(ax, lab)
+    axs[0].set_yticks(range(len(G))); axs[0].set_yticklabels([f"{e['group']} ({e['n']})" for e in G])
+    fig.tight_layout()
+    return fig_to_image(fig, 170)
+
+
 # ---------------------------------------------------------------- flowables
 class Rule(Flowable):
     def __init__(self, width, color=LINE, thickness=0.7, space=4):
@@ -446,7 +462,7 @@ s += [Spacer(1, 4 * mm), P("A REPORT FROM THE CANBERRA BLOOM RECORD", "eyebrow")
 # ---- summary
 s += [P("SUMMARY", "eyebrow"), P("The short answer", "h1"),
       Paragraph(FX["sentence_shift"].replace(f"about {FX['shift_abs_round']} days earlier per decade", f"about <font color='{EARLY}'>{FX['shift_abs_round']} days earlier per decade</font>") + f" Warming explains roughly {FX['share']} of the shift.", st["big"]),
-      P(f"<b>Where the evidence comes from.</b> Every week or two since 1997 a volunteer has walked through the Gardens and written a leaflet naming the plants in flower along the way. The Gardens published these as <i>In Flower This Week</i> until August 2016, and the Friends of the ANBG have continued them since as <i>Flowers, Fruit &amp; Foliage</i>. In every leaflet the featured plants are printed in bold. That makes it possible to list, for each plant, the dates it was in flower, year after year. {FX['sentence_rule']} Section 7 lists every other assumption."),
+      P(f"<b>Where the evidence comes from.</b> Every week or two since 1997 a volunteer has walked through the Gardens and written a leaflet naming the plants in flower along the way. The Gardens published these as <i>In Flower This Week</i> until August 2016, and the Friends of the ANBG have continued them since as <i>Flowers, Fruit &amp; Foliage</i>. In every leaflet the featured plants are printed in bold. That makes it possible to list, for each plant, the dates it was in flower, year after year. {FX['sentence_rule']} Section 9 lists every other assumption."),
       P("What was found", "h2")]
 s += bullets([
     f"<b>Flowering is earlier.</b> Across {FX['n_taxa']} plants seen in at least eight years, the middle of each plant's flowering period moved {FX['shift']} days per decade (95% confidence interval {FX['shift_ci']}). Of the {FX['n_short']} plants with a clear flowering season, {FX['n_short_earlier']} ({FX['pct_short_earlier']}) moved earlier.",
@@ -454,6 +470,8 @@ s += bullets([
     f"<b>Warmth plays a part.</b> {FX['sentence_warming']}",
     f"<b>But warming explains only part of it.</b> {FX['sentence_share']} The rest is probably the Gardens themselves changing (plants maturing, new plantings, watering) and changes in who wrote the leaflets and which paths they walked.",
     f"<b>Plant families move together with the garden.</b> {FX['sentence_families']}",
+    f"<b>Trees, shrubs and herbs.</b> Trees and shrubs respond to warmth alike. Herbs have moved earlier too, but barely follow warm spells (section 6).",
+    f"<b>Records from the 1970s agree.</b> In volunteers' weekly records from 1974–81, warmer years flowered earlier too (section 7).",
 ])
 s += [Spacer(1, 3 * mm), callout([P("How much weight does this bear?", "h3"),
       P("The leaflets were written to guide visitors, not as a scientific survey. A plant only appears when a volunteer chose to walk past it and mention it. The overall pattern across hundreds of plants is fairly robust. The result for any single plant is weak evidence and should be treated as a lead to follow up, not a finding. Read the whole report as a strong hint rather than proof.", "body")], W),
@@ -581,8 +599,58 @@ s += bullets([
 ])
 s += [Spacer(1, 6 * mm), Rule(W), Spacer(1, 2 * mm)]
 
-# ---- 6. limitations
-s += [P("6 · LIMITATIONS", "eyebrow"), P("What this can and can't tell us", "h1")]
+# ---- 6. plant groups
+_g = {e["group"]: e for e in GR["groups"]}
+_hs = GR["comparisons"]["Herb vs Shrub"]["per_degree"]; _sb = GR["by_season"]
+_ci = lambda e: f"{fmt(e['est'])} ({fmt(e['lo'])} to {fmt(e['hi'])})"
+grp_rows = [[P(f"<b>{esc(e['group'])}</b>", "cell"), str(e["n"])] + ([_ci(e["trend"]), _ci(e["per_degree"])] if e["enough"] else
+            ["too few to interpret", ""]) for e in GR["groups"]]
+small_names = "; ".join(f"{esc(e['group'].lower())}: " + ", ".join(sci(k) for k in e["plants"]) for e in GR["groups"] if not e["enough"])
+s += [PageBreak(), P("6 · PLANT GROUPS", "eyebrow"), P("Trees, shrubs and herbs", "h1"),
+      P(f"Each plant was grouped as a tree, shrub, herb, climber, orchid or rosette tree using how botanists describe it in the AusTraits database of Australian plant traits, and the groups were then checked by hand ({GR['n_changed']} plants were moved to a different group). Plants that grow as either a tree or a shrub form their own group. <b>{FX['sentence_groups']}</b>"),
+      chart_groups(),
+      P(f"Groups with at least {GR['min_group']} plants. Dots are estimates and bars 95% confidence intervals, allowing for plants in the same year sharing weather and volunteers. Number of plants in brackets.", "cap"),
+      data_table(["Group", "Plants", "Days per decade (95% CI)", "Days per °C (95% CI)"], grp_rows, [W * .18, W * .1, W * .36, W * .36], numcols=(1,)),
+      P(f"Small groups ({small_names}).", "cap")]
+s += bullets([
+    f"<b>Trees are not more sensitive than shrubs.</b> Trees moved earlier over time by less than shrubs ({FX['grp_tree_trend']} against {FX['grp_shrub_trend']} days per decade), but with only {_g['Tree']['n']} trees the range is wide and includes no change. Per degree of warmth, trees and shrubs respond almost identically (they differ by {FX['grp_tree_vs_shrub_deg']} days).",
+    f"<b>Herbs stand apart.</b> They moved earlier over the years ({FX['grp_herb_trend']} days per decade, 95% CI {FX['grp_herb_trend_ci']}), but their response to warmth is weaker than shrubs' by {abs(_hs['est']):.1f} days per °C (p {pf(_hs['p'])}). Most of the herbs ({_sb['Herb|Dec–Mar']['n']} of {_g['Herb']['n']}) flower in summer, but summer-flowering shrubs still respond ({fmt(_sb['Shrub|Dec–Mar']['per_degree']['est'])} days per °C), so the season isn't the whole explanation. Herbs may answer more to rain or day length.",
+    "<b>The groups are still being checked.</b> One reviewer has checked the groups and a second review is under way. Climbers, orchids and rosette trees have too few plants to say how they are changing.",
+])
+
+# ---- 7. the 1970s records
+_M, _MB = HI["modes"]["strict"], HI["modes"]["blankN"]
+_w, _wb, _w9 = _M["warmth"]["60"], _MB["warmth"]["60"], _M["warmth"]["90"]
+s += [PageBreak(), P("7 · BACK TO THE 1970s", "eyebrow"), P("Weekly records from 1974 to 1981", "h1"),
+      P(f"From 1974 to 1981, volunteers at the Gardens kept a card for each of {FX['h70_n_rows']} plants and marked it week by week as not flowering (N), in bud (B) or flowering (F). The cards were handwritten and later typed into a spreadsheet, which records {FX['h70_n_F']} weeks of flowering. They were kept for a different purpose from the leaflets, by different people and in different ways, so they are used here as a separate check. <b>{FX['sentence_1970s']}</b>"),
+      stat_band([(f"{FX['h70_warmth']} d", f"earlier per °C within 1974–81 ({_w['n_plants']} plants, 95% CI {FX['h70_warmth_ci']})"),
+                 (f"{FX['h70_diff']} d", f"earlier mid-flowering in the leaflets than in the 1970s records ({_M['n_plants']} plants, 95% CI {FX['h70_diff_ci']})"),
+                 (FX["h70_cooler"], f"how much cooler 1974–81 was than 1997–{LY}"),
+                 (f"{FX['h70_joined']} d", f"per decade, both records joined, 1974 to now (95% CI {FX['h70_joined_ci']})")], W),
+      Spacer(1, 4 * mm),
+      P("Warmer years flowered earlier then too", "h2"),
+      P(f"Within the eight years, each plant was compared with itself: in years when the weeks before it flowered were warmer than usual, did it flower earlier? It did, by about {FX['h70_warmth']} days per °C over a 60-day run-up ({fmt(_w9['est'])} over 90 days). Leaving out any one year still gives {FX['h70_dropone']} days per °C. This doesn't depend on the leaflets at all, and it is close to what the leaflets show for recent years ({FX['sens_range']} days per °C)."),
+      P("Why the comparison with the leaflets is only a hint", "h2"),
+      P(f"The volunteers' cards follow a plant to the end of its flowering, but the leaflets tend to feature a plant while it is at its best. On average a plant's last leaflet mention comes {FX['h70_last_gap']} days before the last week the 1970s volunteers saw it in flower. If the last quarter of each 1970s flowering spell is cut off to match, the {FX['h70_diff']}-day gap shrinks to {FX['h70_trimmed']} days (95% CI {FX['h70_trimmed_ci']}). So most of the gap could come from the different way the records were kept, rather than from a real change."),
+      PageBreak(), P("7 · BACK TO THE 1970s (CONTINUED)", "eyebrow"), P("Reading the blank weeks", "h2"),
+      P(f"Many weeks on the cards are blank. The records' author says a blank is a mix of \"nobody looked\" and \"looked, not flowering\". The main figures use a strict reading: a flowering spell counts only if a not-flowering or bud mark is recorded within two weeks before and after it. Treating every blank as not flowering (except in {sum(n for _, n in HI['gap_years'])} weeks when almost nothing was recorded anywhere in the Gardens) gives similar answers."),
+      data_table(["", "Strict reading (main)", "Blank = not flowering"],
+                 [["Plants compared with the leaflets", str(_M["n_plants"]), str(_MB["n_plants"])],
+                  ["Leaflets minus 1970s, mid-flowering (days)", f"−{FX['h70_diff']} ({FX['h70_diff_ci']})", f"−{FX['h70_diff_b']} ({FX['h70_diff_b_ci']})"],
+                  ["Trend per decade, both records joined", f"{FX['h70_joined']} ({FX['h70_joined_ci']})", _ci(_MB["joined"])],
+                  ["Trend per decade, leaflets only, same plants", f"{FX['h70_leaf_only']} ({FX['h70_leaf_only_ci']})", _ci(_MB["leaflets_only"])],
+                  ["Days earlier per °C within 1974–81 (60-day run-up)", f"{FX['h70_warmth']} ({FX['h70_warmth_ci']}), {_w['n_plants']} plants", f"{FX['h70_warmth_b']} ({FX['h70_warmth_b_ci']}), {_wb['n_plants']} plants"]],
+                 [W * .4, W * .3, W * .3], numcols=(1, 2)),
+      P("Only plants with a defined flowering season, at least two flowering spells in the 1970s and at least three well-covered years in the leaflets are compared. The warmth figures use every named plant in the 1970s records, whether or not it appears in the leaflets, with uncertainty that allows for the plants in one year sharing the same weather.", "cap"),
+      P("Plant by plant", "h2"),
+      P(f"The {len(_M['table'])} plants compared under the strict reading. Mid-flowering is the middle of the weeks a plant was in flower, averaged over the years. Negative differences mean the leaflets put the plant earlier.", "cap"),
+      data_table(["Plant", "1970s spells", "Mid-flowering 1974–81", "Leaflet years", "Mid-flowering in leaflets", "Difference (days)"],
+                 [[P(sci(r["key"]) + (f" <font color='{INK3}' size='7'>{esc(r['common'])}</font>" if r["common"] and not re.match(r"(?i)^(a|an) ", r["common"]) else ""), "cell"),
+                   str(r["n70"]), r["mid70"], str(r["n_leaf"]), r["mid_leaf"], fmt(r["diff"])] for r in sorted(_M["table"], key=lambda r: r["key"])],
+                 [W * .4, W * .1, W * .14, W * .1, W * .14, W * .12], numcols=(1, 2, 3, 4, 5))]
+
+# ---- 8. limitations
+s += [Spacer(1, 8 * mm), P("8 · LIMITATIONS", "eyebrow"), P("What this can and can't tell us", "h1")]
 s += bullets([
     "<b>The leaflets are not a survey.</b> A plant is recorded only when a volunteer chose to feature it. Its absence in a given week means little.",
     "<b>Single plants are weak evidence.</b> With hundreds of plants tested, some will show large shifts by chance. Only the q values guard against that, and only a handful of plants pass.",
@@ -590,9 +658,10 @@ s += bullets([
     "<b>Automated reading makes mistakes.</b> The website shows every extracted plant beside its leaflet so errors can be found, and a checking page measures the error rate.",
     f"<b>Weather is measured at the airport.</b> Canberra Airport is about 8 km from the Gardens. Year-to-year changes track well, but the Gardens' own conditions differ, and it is irrigated. Temperatures after {sp['acorn_end'][:4]} come from a weather model, not the Bureau's adjusted record.",
     "<b>Correlation is not proof of cause.</b> Warm years flowering early fits a warming effect, but the leaflets alone can't rule out other explanations.",
+    "<b>The 1970s records were kept differently.</b> Many volunteers kept the cards, and they didn't all record in the same way. Many weeks are blank, which may mean nobody looked or the plant wasn't flowering. The results are shown under two readings of the blanks.",
 ])
-# ---- 7. rules and assumptions (same list, same wording as the website's Findings page)
-s += [PageBreak(), P("7 · RULES AND ASSUMPTIONS", "eyebrow"), P("What was assumed, and how often it applies", "h1"),
+# ---- 9. rules and assumptions (same list, same wording as the website's Findings page)
+s += [PageBreak(), P("9 · RULES AND ASSUMPTIONS", "eyebrow"), P("What was assumed, and how often it applies", "h1"),
       P(f"<b>{FX['sentence_rule']}</b> Every other rule and assumption behind the results is listed here, with how many records or plants it affects. The website's Leaflets page shows, for every record, whether it was used and why not.")]
 _rows, _g = [], None
 for a in FX["assumptions"]:
@@ -612,7 +681,7 @@ gl = [("Mid-flowering date", "The middle of the dates a plant was mentioned in a
       ("ACORN-SAT, ERA5", "The Bureau of Meteorology's adjusted temperature record, and a global weather reanalysis used to fill recent months and rainfall.")]
 s += [data_table(["Term", "Meaning"], [[f"<b>{a}</b>", b] for a, b in gl], [W * .26, W * .74])]
 s += [P("Credits and sources", "h2"),
-      P(f"Leaflets written by the volunteers of the Australian National Botanic Gardens and the Friends of the ANBG. Short excerpts are used for analysis only. Plant names: Atlas of Living Australia. Temperature: Bureau of Meteorology ACORN-SAT (CC BY). Rainfall and recent temperature: Copernicus ERA5 via Open-Meteo (CC BY 4.0). The website, code and processed data are at <link href='{SITE}' color='{ACCENT}'>{SITE}</link> and <link href='{REPO}' color='{ACCENT}'>{REPO}</link>. Report generated {GEN}.", "small")]
+      P(f"Leaflets written by the volunteers of the Australian National Botanic Gardens and the Friends of the ANBG. Short excerpts are used for analysis only. Plant names: Atlas of Living Australia. Temperature: Bureau of Meteorology ACORN-SAT (CC BY). Rainfall and recent temperature: Copernicus ERA5 via Open-Meteo (CC BY 4.0). Growth forms: AusTraits 8.0.0 (CC BY 4.0). 1974–81 weekly records: kept by ANBG volunteers, transcribed from their cards. The website, code and processed data are at <link href='{SITE}' color='{ACCENT}'>{SITE}</link> and <link href='{REPO}' color='{ACCENT}'>{REPO}</link>. Report generated {GEN}.", "small")]
 
 doc.build(s)
 print("wrote", os.path.relpath(OUT, ROOT), f"{os.path.getsize(OUT) / 1e6:.1f} MB")

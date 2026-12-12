@@ -1,0 +1,726 @@
+{
+"groups": [
+{
+"group": "Tree",
+"n": 34,
+"n_short": 27,
+"plants": [
+"Acacia aneura",
+"Acacia baileyana",
+"Acacia cognata",
+"Acacia filicifolia",
+"Acacia melanoxylon",
+"Acacia podalyriifolia",
+"Acronychia littoralis",
+"Allocasuarina littoralis",
+"Allocasuarina torulosa",
+"Alloxylon pinnatum",
+"Androcalva fraseri",
+"Angophora costata",
+"Backhousia citriodora",
+"Backhousia myrtifolia",
+"Banksia aquilonia",
+"Banksia integrifolia",
+"Brachychiton rupestris",
+"Buckinghamia celsissima",
+"Callicoma serratifolia",
+"Callistemon recurvus",
+"Corymbia ficifolia",
+"Corymbia ficifolia 'Dwarf Orange'",
+"Cuttsia viburnea",
+"Eucalyptus caesia",
+"Eucalyptus curtisii",
+"Eucalyptus gregsoniana",
+"Eucalyptus lansdowneana",
+"Grevillea robusta",
+"Hymenosporum flavum",
+"Leptospermum amboinense",
+"Olearia argophylla",
+"Prostanthera lasianthos",
+"Syzygium australe",
+"Vesselowskya rubifolia"
+],
+"trend": {
+"est": -4.0,
+"lo": -9.1,
+"hi": 1.2,
+"p": 0.135
+},
+"per_degree": {
+"est": -4.2,
+"lo": -7.2,
+"hi": -1.2,
+"p": 0.006
+},
+"n_seasons": 460,
+"trend_short": {
+"est": -2.4,
+"lo": -7.5,
+"hi": 2.6,
+"p": 0.348
+},
+"per_degree_short": {
+"est": -3.9,
+"lo": -6.6,
+"hi": -1.2,
+"p": 0.005
+},
+"enough": true
+},
+{
+"group": "Tree or shrub",
+"n": 48,
+"n_short": 36,
+"plants": [
+"Acacia caesiella",
+"Acacia covenyi",
+"Acacia fauntleroyi",
+"Acacia fimbriata",
+"Acacia ingramii",
+"Acacia oshanesii",
+"Acacia parvipinnula",
+"Acacia pravissima",
+"Acacia pravissima 'Kuranga Cascade'",
+"Acacia pycnantha",
+"Acacia subulata",
+"Acacia terminalis",
+"Banksia aemula",
+"Banksia marginata",
+"Banksia media",
+"Banksia occidentalis",
+"Banksia serrata",
+"Banksia speciosa",
+"Boronia muelleri",
+"Boronia muelleri 'Sunset Serenade'",
+"Bursaria spinosa",
+"Callistemon brachyandrus",
+"Callistemon chisholmii",
+"Callistemon montanus",
+"Callistemon salignus",
+"Callistemon viminalis",
+"Ceratopetalum gummiferum",
+"Correa lawrenceana",
+"Eremophila dalyana",
+"Eremophila oldfieldii",
+"Eremophila oppositifolia",
+"Eremophila youngii",
+"Grevillea albiflora",
+"Grevillea barklyana",
+"Hakea archaeoides",
+"Hakea drupacea",
+"Hakea francisiana",
+"Hakea laurina",
+"Hakea macraeana",
+"Hakea petiolaris",
+"Hibiscus heterophyllus",
+"Hibiscus splendens",
+"Jacksonia scoparia",
+"Lambertia inermis",
+"Leptospermum polygalifolium",
+"Melaleuca linariifolia",
+"Stenocarpus angustifolius",
+"Zieria arborescens"
+],
+"trend": {
+"est": -1.1,
+"lo": -7.3,
+"hi": 5.0,
+"p": 0.722
+},
+"per_degree": {
+"est": -2.9,
+"lo": -6.3,
+"hi": 0.6,
+"p": 0.104
+},
+"n_seasons": 651,
+"trend_short": {
+"est": -1.4,
+"lo": -6.2,
+"hi": 3.4,
+"p": 0.568
+},
+"per_degree_short": {
+"est": -4.0,
+"lo": -6.9,
+"hi": -1.0,
+"p": 0.008
+},
+"enough": true
+},
+{
+"group": "Shrub",
+"n": 238,
+"n_short": 177,
+"plants": [
+"Acacia alata",
+"Acacia amoena",
+"Acacia aphylla",
+"Acacia beckleri",
+"Acacia boormanii",
+"Acacia cardiophylla",
+"Acacia cognata 'Green Mist'",
+"Acacia consobrina",
+"Acacia dawsonii",
+"Acacia flexifolia",
+"Acacia gordonii",
+"Acacia kybeanensis",
+"Acacia leprosa 'Scarlet Blaze'",
+"Acacia linifolia",
+"Acacia myrtifolia",
+"Acacia phasmoides",
+"Acacia siculiformis",
+"Acacia ulicifolia",
+"Actinodium cunninghamii",
+"Adenanthos obovatus",
+"Alyogyne huegelii",
+"Alyogyne huegelii 'West Coast Gem'",
+"Asterolasia hexapetala",
+"Baeckea crassifolia",
+"Banksia baueri",
+"Banksia baxteri",
+"Banksia blechnifolia",
+"Banksia conferta",
+"Banksia epica",
+"Banksia ericifolia",
+"Banksia ericifolia 'Red Clusters'",
+"Banksia heliantha",
+"Banksia neoanglica",
+"Banksia oblongifolia",
+"Banksia ornata",
+"Banksia paludosa",
+"Banksia penicillata",
+"Banksia petiolaris",
+"Banksia pilostylis",
+"Banksia plagiocarpa",
+"Banksia robur",
+"Banksia spinulosa",
+"Banksia spinulosa 'Birthday Candles'",
+"Banksia squarrosa",
+"Bauera rubioides",
+"Beaufortia decussata",
+"Boronia heterophylla",
+"Boronia microphylla",
+"Boronia pinnata",
+"Callistemon citrinus",
+"Callistemon citrinus 'Splendens'",
+"Callistemon comboynensis",
+"Callistemon pachyphyllus 'Smoked Salmon'",
+"Callistemon subulatus",
+"Calothamnus quadrifidus",
+"Calothamnus tuberosus",
+"Chamelaucium uncinatum 'Purple Pride'",
+"Chorizema cordatum",
+"Coleus argentatus",
+"Commersonia magniflora",
+"Coronidium elatum",
+"Correa alba",
+"Correa baeuerlenii",
+"Correa glabra",
+"Correa pulchella",
+"Correa pulchella 'Pink Mist'",
+"Correa reflexa",
+"Crowea exalata",
+"Crowea saligna",
+"Dampiera lanceolata",
+"Dampiera purpurea",
+"Dampiera stricta",
+"Dampiera sylvestris",
+"Daviesia horrida",
+"Dracophyllum desgrazii",
+"Dracophyllum macranthum",
+"Epacris calvertiana",
+"Epacris impressa",
+"Epacris longiflora",
+"Epacris longiflora 'Nectar Pink'",
+"Epacris purpurascens",
+"Epacris reclinata",
+"Eremaea pauciflora",
+"Eremophila alternifolia",
+"Eremophila bowmanii",
+"Eremophila calorhabdos",
+"Eremophila christophori",
+"Eremophila drummondii",
+"Eremophila glabra",
+"Eremophila maculata",
+"Eremophila microtheca",
+"Eremophila nivea",
+"Eremophila racemosa",
+"Eremophila subfloccosa",
+"Eremophila warnesii",
+"Eriostemon australasius",
+"Eucalyptus macrocarpa",
+"Eucryphia wilkiei",
+"Gastrolobium celsianum",
+"Gossypium sturtianum",
+"Grevillea acanthifolia",
+"Grevillea asteriscosa",
+"Grevillea baueri",
+"Grevillea beadleana",
+"Grevillea corrugata",
+"Grevillea dielsiana",
+"Grevillea diminuta",
+"Grevillea dimorpha",
+"Grevillea flexuosa",
+"Grevillea floribunda",
+"Grevillea iaspicula",
+"Grevillea irrasa",
+"Grevillea jephcottii",
+"Grevillea johnsonii",
+"Grevillea juniperina",
+"Grevillea lanigera",
+"Grevillea lavandulacea",
+"Grevillea leptobotrys",
+"Grevillea longifolia",
+"Grevillea manglesii",
+"Grevillea maxwellii",
+"Grevillea monticola",
+"Grevillea rhyolitica",
+"Grevillea ripicola",
+"Grevillea rosmarinifolia",
+"Grevillea rosmarinifolia 'Rosy Posy'",
+"Grevillea sericea",
+"Grevillea speciosa",
+"Grevillea triloba",
+"Grevillea tripartita",
+"Grevillea vestita",
+"Grevillea wilkinsonii",
+"Grevillea wilsonii",
+"Guichenotia ledifolia",
+"Hakea bakeriana",
+"Hakea clavata",
+"Hakea corymbosa",
+"Hakea cristata",
+"Hakea cycloptera",
+"Hakea obtusa",
+"Hakea purpurea",
+"Hakea recurva",
+"Hakea scoparia",
+"Hakea varia",
+"Hakea verrucosa",
+"Halgania anagalloides",
+"Halgania cyanea",
+"Hardenbergia comptoniana",
+"Hemiandra pungens",
+"Hibbertia empetrifolia",
+"Hibbertia kaputarensis",
+"Hibbertia pedunculata",
+"Hibbertia saligna",
+"Hibbertia serpyllifolia",
+"Hibbertia stellaris",
+"Hibbertia vestita",
+"Hibiscus divaricatus",
+"Homoranthus darwinioides",
+"Homoranthus flavescens",
+"Homoranthus prolixus",
+"Hybanthus floribundus",
+"Hypocalymma angustifolium",
+"Hypocalymma xanthopetalum",
+"Indigofera australis",
+"Isopogon anemonifolius",
+"Isopogon asper",
+"Isopogon cuneatus",
+"Jasminum suavissimum",
+"Kunzea ambigua",
+"Kunzea pulchella",
+"Labichea lanceolata",
+"Lambertia formosa",
+"Lechenaultia biloba",
+"Lechenaultia formosa",
+"Leptospermum brevipes",
+"Leptospermum spectabile",
+"Leptospermum squarrosum",
+"Leucopogon microphyllus",
+"Logania albiflora",
+"Lomatia tinctoria",
+"Melaleuca fulgens",
+"Melaleuca fulgens 'Hot Pink'",
+"Melaleuca radula",
+"Melaleuca spathulata",
+"Melaleuca thymifolia",
+"Micromyrtus ciliata",
+"Muehlenbeckia axillaris",
+"Myoporum parvifolium",
+"Olearia astroloba",
+"Olearia phlogopappa",
+"Persoonia acerosa",
+"Persoonia chamaepitys",
+"Persoonia pinifolia",
+"Phebalium squamulosum",
+"Phebalium whitei",
+"Philotheca myoporoides",
+"Philotheca verrucosa 'J. Semmens'",
+"Pilidiostigma rhytispermum",
+"Pimelea ferruginea 'Magenta Mist'",
+"Platylobium formosum",
+"Platysace lanceolata",
+"Podolobium aciculiferum",
+"Pomaderris intermedia",
+"Prostanthera magnifica",
+"Prostanthera phylicifolia",
+"Prostanthera porcata",
+"Prostanthera rotundifolia",
+"Ptilotus obovatus",
+"Rhododendron lochiae",
+"Ricinocarpos bowmanii",
+"Sannantha pluriflora",
+"Senna artemisioides",
+"Solanum sturtianum",
+"Spyridium burragorang",
+"Spyridium scortechinii",
+"Styphelia nesophila",
+"Swainsona galegifolia",
+"Telopea mongaensis",
+"Telopea speciosissima",
+"Telopea speciosissima 'Corroboree'",
+"Telopea speciosissima 'Wirrimbirra White'",
+"Templetonia retusa",
+"Tetratheca ciliata",
+"Tetratheca thymifolia",
+"Thomasia petalocalyx",
+"Thryptomene denticulata",
+"Thryptomene saxicola",
+"Thryptomene saxicola 'Pink Lace'",
+"Verticordia chrysantha",
+"Verticordia galeata",
+"Verticordia pennigera",
+"Verticordia plumosa",
+"Westringia glabra",
+"Westringia longifolia",
+"Woollsia pungens",
+"Zieria adenophora",
+"Zieria formosa",
+"Zieria prostrata"
+],
+"trend": {
+"est": -6.9,
+"lo": -9.7,
+"hi": -4.1,
+"p": 0.0
+},
+"per_degree": {
+"est": -4.4,
+"lo": -6.2,
+"hi": -2.7,
+"p": 0.0
+},
+"n_seasons": 3183,
+"trend_short": {
+"est": -5.7,
+"lo": -8.3,
+"hi": -3.2,
+"p": 0.0
+},
+"per_degree_short": {
+"est": -4.9,
+"lo": -6.7,
+"hi": -3.1,
+"p": 0.0
+},
+"enough": true
+},
+{
+"group": "Herb",
+"n": 38,
+"n_short": 26,
+"plants": [
+"Actinotus helianthi",
+"Anigozanthos flavidus",
+"Anigozanthos manglesii",
+"Arthropodium milleflorum",
+"Blandfordia grandiflora",
+"Brachyscome formosa",
+"Brachyscome multifida",
+"Brachyscome multifida 'Breakoday'",
+"Bulbine glauca",
+"Calostemma purpureum",
+"Chrysocephalum apiculatum",
+"Crinum pedunculatum",
+"Dampiera linearis",
+"Dampiera salahae",
+"Dietes robinsoniana",
+"Goodenia heterophylla",
+"Helmholtzia glaberrima",
+"Isotoma axillaris",
+"Lythrum salicaria",
+"Orthrosanthus multiflorus",
+"Pelargonium rodneyanum",
+"Ptilotus manglesii",
+"Ranunculus collinus",
+"Rhodanthe anthemoides",
+"Rhodanthe chlorocephala",
+"Scaevola aemula",
+"Scaevola albida",
+"Scaevola calliptera",
+"Scaevola phlebopetala",
+"Scaevola ramosissima",
+"Senecio linearifolius",
+"Swainsona formosa",
+"Teucrium argutum",
+"Thelionema grande",
+"Veronica perfoliata",
+"Viola hederacea",
+"Wahlenbergia gloriosa",
+"Xerochrysum bracteatum"
+],
+"trend": {
+"est": -5.8,
+"lo": -9.8,
+"hi": -1.7,
+"p": 0.005
+},
+"per_degree": {
+"est": -0.4,
+"lo": -2.5,
+"hi": 1.6,
+"p": 0.662
+},
+"n_seasons": 545,
+"trend_short": {
+"est": -4.5,
+"lo": -7.4,
+"hi": -1.7,
+"p": 0.002
+},
+"per_degree_short": {
+"est": -0.9,
+"lo": -2.9,
+"hi": 1.1,
+"p": 0.358
+},
+"enough": true
+},
+{
+"group": "Orchid",
+"n": 5,
+"n_short": 5,
+"plants": [
+"Cymbidium suave",
+"Dendrobium falcorostrum",
+"Dendrobium kingianum",
+"Dendrobium speciosum",
+"Sarcochilus falcatus"
+],
+"trend": {
+"est": -3.5,
+"lo": -17.3,
+"hi": 10.2,
+"p": 0.617
+},
+"per_degree": {
+"est": -7.2,
+"lo": -16.7,
+"hi": 2.3,
+"p": 0.138
+},
+"n_seasons": 66,
+"trend_short": {
+"est": -3.5,
+"lo": -17.3,
+"hi": 10.2,
+"p": 0.617
+},
+"per_degree_short": {
+"est": -7.2,
+"lo": -16.7,
+"hi": 2.3,
+"p": 0.138
+},
+"enough": false
+},
+{
+"group": "Climber",
+"n": 6,
+"n_short": 6,
+"plants": [
+"Billardiera lehmanniana",
+"Hardenbergia violacea",
+"Hibbertia scandens",
+"Kennedia retrorsa",
+"Pandorea jasminoides",
+"Pandorea pandorana"
+],
+"trend": {
+"est": 4.6,
+"lo": -8.2,
+"hi": 17.4,
+"p": 0.485
+},
+"per_degree": {
+"est": -5.2,
+"lo": -16.4,
+"hi": 6.0,
+"p": 0.362
+},
+"n_seasons": 88,
+"trend_short": {
+"est": 4.6,
+"lo": -8.2,
+"hi": 17.4,
+"p": 0.485
+},
+"per_degree_short": {
+"est": -5.2,
+"lo": -16.4,
+"hi": 6.0,
+"p": 0.362
+},
+"enough": false
+},
+{
+"group": "Rosette tree",
+"n": 3,
+"n_short": 2,
+"plants": [
+"Doryanthes excelsa",
+"Xanthorrhoea glauca",
+"Xanthorrhoea johnsonii"
+],
+"enough": false
+},
+{
+"group": "Grass or mat-rush",
+"n": 2,
+"n_short": 1,
+"plants": [
+"Lomandra leucocephala",
+"Triodia scariosa"
+],
+"enough": false
+},
+{
+"group": "Not classified",
+"n": 1,
+"n_short": 1,
+"plants": [
+"Chrysocephalum semiamplexicaule"
+],
+"enough": false
+}
+],
+"comparisons": {
+"Tree vs Shrub": {
+"trend": {
+"est": 2.9,
+"lo": -1.4,
+"hi": 7.3,
+"p": 0.186
+},
+"per_degree": {
+"est": 0.2,
+"lo": -2.4,
+"hi": 2.8,
+"p": 0.883
+}
+},
+"Herb vs Shrub": {
+"trend": {
+"est": 1.1,
+"lo": -3.0,
+"hi": 5.2,
+"p": 0.599
+},
+"per_degree": {
+"est": 4.0,
+"lo": 1.4,
+"hi": 6.5,
+"p": 0.002
+}
+},
+"Tree vs Herb": {
+"trend": {
+"est": 1.8,
+"lo": -4.7,
+"hi": 8.3,
+"p": 0.584
+},
+"per_degree": {
+"est": -3.8,
+"lo": -7.3,
+"hi": -0.3,
+"p": 0.033
+}
+}
+},
+"n_reviewed": 22,
+"n_changed": 16,
+"n_plants": 375,
+"min_group": 20,
+"by_season": {
+"Tree|Apr–Aug": {
+"n": 11,
+"per_degree": {
+"est": -7.7,
+"lo": -15.7,
+"hi": 0.4,
+"p": 0.063
+}
+},
+"Tree|Sep–Nov": {
+"n": 7,
+"per_degree": {
+"est": -5.7,
+"lo": -21.8,
+"hi": 10.5,
+"p": 0.491
+}
+},
+"Tree|Dec–Mar": {
+"n": 16,
+"per_degree": {
+"est": -2.8,
+"lo": -5.8,
+"hi": 0.2,
+"p": 0.071
+}
+},
+"Shrub|Apr–Aug": {
+"n": 105,
+"per_degree": {
+"est": -5.0,
+"lo": -7.4,
+"hi": -2.6,
+"p": 0.0
+}
+},
+"Shrub|Sep–Nov": {
+"n": 72,
+"per_degree": {
+"est": -4.9,
+"lo": -8.2,
+"hi": -1.6,
+"p": 0.003
+}
+},
+"Shrub|Dec–Mar": {
+"n": 61,
+"per_degree": {
+"est": -3.6,
+"lo": -6.5,
+"hi": -0.7,
+"p": 0.015
+}
+},
+"Herb|Apr–Aug": {
+"n": 1
+},
+"Herb|Sep–Nov": {
+"n": 8,
+"per_degree": {
+"est": 0.5,
+"lo": -12.3,
+"hi": 13.4,
+"p": 0.934
+}
+},
+"Herb|Dec–Mar": {
+"n": 29,
+"per_degree": {
+"est": -0.7,
+"lo": -2.9,
+"hi": 1.4,
+"p": 0.503
+}
+}
+}
+}

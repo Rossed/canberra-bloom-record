@@ -1,0 +1,1571 @@
+{
+"modes": {
+"strict": {
+"n_plants": 62,
+"n_seasons70": 172,
+"diff": {
+"est": -13.2,
+"lo": -20.4,
+"hi": -6.2,
+"n": 62
+},
+"n_earlier": 46,
+"joined": {
+"est": -3.9,
+"lo": -6.7,
+"hi": -1.1
+},
+"leaflets_only": {
+"est": -3.4,
+"lo": -7.2,
+"hi": 0.3
+},
+"last_gap": {
+"est": -47.0,
+"lo": -56.6,
+"hi": -37.0,
+"n": 62
+},
+"diff_trimmed": {
+"est": -1.1,
+"lo": -8.4,
+"hi": 6.4,
+"n": 62
+},
+"table": [
+{
+"key": "Acacia baileyana",
+"common": "Cootamundra Wattle",
+"n70": 2,
+"mid70": "30 Aug",
+"n_leaf": 22,
+"mid_leaf": "27 Aug",
+"diff": -2.5
+},
+{
+"key": "Acacia boormanii",
+"common": "Snowy River Wattle",
+"n70": 2,
+"mid70": "18 Sep",
+"n_leaf": 25,
+"mid_leaf": "31 Aug",
+"diff": -18.3
+},
+{
+"key": "Acacia cardiophylla",
+"common": "Wyalong Wattle",
+"n70": 2,
+"mid70": "29 Sep",
+"n_leaf": 10,
+"mid_leaf": "29 Aug",
+"diff": -31.4
+},
+{
+"key": "Acacia dawsonii",
+"common": "Poverty Wattle",
+"n70": 2,
+"mid70": "1 Oct",
+"n_leaf": 8,
+"mid_leaf": "9 Sep",
+"diff": -22.2
+},
+{
+"key": "Acacia kybeanensis",
+"common": "Kybean Wattle",
+"n70": 2,
+"mid70": "28 Aug",
+"n_leaf": 8,
+"mid_leaf": "27 Aug",
+"diff": -0.8
+},
+{
+"key": "Anigozanthos flavidus",
+"common": "Tall Kangaroo Paw",
+"n70": 2,
+"mid70": "5 Feb",
+"n_leaf": 28,
+"mid_leaf": "2 Jan",
+"diff": -33.9
+},
+{
+"key": "Asterolasia hexapetala",
+"common": null,
+"n70": 3,
+"mid70": "25 Oct",
+"n_leaf": 9,
+"mid_leaf": "15 Oct",
+"diff": -10.6
+},
+{
+"key": "Banksia ericifolia",
+"common": "Heath Banksia",
+"n70": 3,
+"mid70": "1 Jul",
+"n_leaf": 25,
+"mid_leaf": "9 Jun",
+"diff": -22.0
+},
+{
+"key": "Banksia integrifolia",
+"common": "Coast Coastal Banksia",
+"n70": 3,
+"mid70": "24 Aug",
+"n_leaf": 27,
+"mid_leaf": "18 May",
+"diff": -98.7
+},
+{
+"key": "Banksia oblongifolia",
+"common": "Fern-leaved Dwarf Banksia",
+"n70": 3,
+"mid70": "30 Jun",
+"n_leaf": 22,
+"mid_leaf": "30 May",
+"diff": -30.7
+},
+{
+"key": "Boronia microphylla",
+"common": "Small-leaved Boronia",
+"n70": 3,
+"mid70": "11 Nov",
+"n_leaf": 14,
+"mid_leaf": "4 Nov",
+"diff": -6.1
+},
+{
+"key": "Boronia muelleri",
+"common": "Forest Boronia",
+"n70": 3,
+"mid70": "25 Oct",
+"n_leaf": 12,
+"mid_leaf": "9 Oct",
+"diff": -16.2
+},
+{
+"key": "Boronia pinnata",
+"common": "Pinnate Boronia",
+"n70": 5,
+"mid70": "26 Oct",
+"n_leaf": 13,
+"mid_leaf": "25 Oct",
+"diff": -1.1
+},
+{
+"key": "Callistemon citrinus",
+"common": "Crimson Bottlebrush",
+"n70": 5,
+"mid70": "27 Dec",
+"n_leaf": 16,
+"mid_leaf": "25 Mar",
+"diff": 88.0
+},
+{
+"key": "Callistemon salignus",
+"common": "Willow Bottlebrush",
+"n70": 5,
+"mid70": "22 Nov",
+"n_leaf": 13,
+"mid_leaf": "17 Nov",
+"diff": -5.3
+},
+{
+"key": "Callistemon viminalis",
+"common": "Weeping Bottlebrush",
+"n70": 2,
+"mid70": "24 Feb",
+"n_leaf": 25,
+"mid_leaf": "9 Feb",
+"diff": -14.5
+},
+{
+"key": "Calostemma purpureum",
+"common": "Garland Lily",
+"n70": 4,
+"mid70": "12 Feb",
+"n_leaf": 21,
+"mid_leaf": "9 Feb",
+"diff": -3.2
+},
+{
+"key": "Correa lawrenceana",
+"common": "Mountain Correa",
+"n70": 4,
+"mid70": "6 May",
+"n_leaf": 12,
+"mid_leaf": "4 Jun",
+"diff": 29.2
+},
+{
+"key": "Crowea saligna",
+"common": "Willow-leaved Crowea",
+"n70": 2,
+"mid70": "24 May",
+"n_leaf": 19,
+"mid_leaf": "28 Apr",
+"diff": -25.8
+},
+{
+"key": "Epacris calvertiana",
+"common": null,
+"n70": 2,
+"mid70": "1 Oct",
+"n_leaf": 24,
+"mid_leaf": "3 Jul",
+"diff": -90.4
+},
+{
+"key": "Epacris purpurascens",
+"common": "Rigid Epacris",
+"n70": 3,
+"mid70": "23 Oct",
+"n_leaf": 8,
+"mid_leaf": "18 Aug",
+"diff": -65.5
+},
+{
+"key": "Eremophila drummondii",
+"common": "Drummond's Eremophila",
+"n70": 2,
+"mid70": "24 Nov",
+"n_leaf": 12,
+"mid_leaf": "5 Oct",
+"diff": -49.8
+},
+{
+"key": "Eriostemon australasius",
+"common": "Waxflower",
+"n70": 3,
+"mid70": "6 Nov",
+"n_leaf": 11,
+"mid_leaf": "25 Oct",
+"diff": -11.9
+},
+{
+"key": "Eucalyptus caesia",
+"common": "Gungurru",
+"n70": 2,
+"mid70": "23 Jul",
+"n_leaf": 12,
+"mid_leaf": "15 Aug",
+"diff": 22.7
+},
+{
+"key": "Grevillea baueri",
+"common": "Bauer's Grevillea",
+"n70": 2,
+"mid70": "13 Aug",
+"n_leaf": 17,
+"mid_leaf": "19 Jul",
+"diff": -25.0
+},
+{
+"key": "Grevillea dimorpha",
+"common": "Flame Grevillea",
+"n70": 3,
+"mid70": "15 Jul",
+"n_leaf": 17,
+"mid_leaf": "27 Aug",
+"diff": 43.0
+},
+{
+"key": "Grevillea floribunda",
+"common": "Seven Dwarfs Grevillea",
+"n70": 2,
+"mid70": "26 Sep",
+"n_leaf": 15,
+"mid_leaf": "3 Aug",
+"diff": -53.2
+},
+{
+"key": "Grevillea lavandulacea",
+"common": "Lavender Grevillea",
+"n70": 2,
+"mid70": "7 Oct",
+"n_leaf": 15,
+"mid_leaf": "11 Sep",
+"diff": -26.4
+},
+{
+"key": "Grevillea longifolia",
+"common": "Long-leaf Grevillea",
+"n70": 2,
+"mid70": "19 Nov",
+"n_leaf": 19,
+"mid_leaf": "8 Oct",
+"diff": -41.4
+},
+{
+"key": "Grevillea rosmarinifolia",
+"common": "Rosemary Grevillea",
+"n70": 3,
+"mid70": "16 Aug",
+"n_leaf": 14,
+"mid_leaf": "24 Jul",
+"diff": -22.7
+},
+{
+"key": "Grevillea speciosa",
+"common": "Red Spider Flower",
+"n70": 3,
+"mid70": "6 Nov",
+"n_leaf": 14,
+"mid_leaf": "23 Sep",
+"diff": -43.8
+},
+{
+"key": "Hakea cycloptera",
+"common": "Elm-seed Hakea",
+"n70": 2,
+"mid70": "18 Jun",
+"n_leaf": 19,
+"mid_leaf": "30 May",
+"diff": -19.7
+},
+{
+"key": "Hakea drupacea",
+"common": "Sweet Hakea",
+"n70": 2,
+"mid70": "8 May",
+"n_leaf": 25,
+"mid_leaf": "17 May",
+"diff": 8.7
+},
+{
+"key": "Hakea macraeana",
+"common": "Willow Needlewood",
+"n70": 2,
+"mid70": "13 Sep",
+"n_leaf": 10,
+"mid_leaf": "19 Sep",
+"diff": 5.8
+},
+{
+"key": "Hakea petiolaris",
+"common": "Sea-urchin Hakea",
+"n70": 2,
+"mid70": "20 Jun",
+"n_leaf": 12,
+"mid_leaf": "24 May",
+"diff": -26.7
+},
+{
+"key": "Hardenbergia violacea",
+"common": "Native Lilac",
+"n70": 2,
+"mid70": "3 Sep",
+"n_leaf": 24,
+"mid_leaf": "13 Sep",
+"diff": 10.2
+},
+{
+"key": "Hibbertia empetrifolia",
+"common": "Tangled Guinea-flower",
+"n70": 2,
+"mid70": "24 Oct",
+"n_leaf": 25,
+"mid_leaf": "12 Oct",
+"diff": -12.1
+},
+{
+"key": "Hibbertia pedunculata",
+"common": "Stalked Guinea-flower",
+"n70": 3,
+"mid70": "22 Jan",
+"n_leaf": 23,
+"mid_leaf": "6 Jan",
+"diff": -16.7
+},
+{
+"key": "Hibbertia saligna",
+"common": null,
+"n70": 3,
+"mid70": "19 Oct",
+"n_leaf": 11,
+"mid_leaf": "30 Aug",
+"diff": -49.9
+},
+{
+"key": "Hibbertia scandens",
+"common": "Climbing Guinea Flower",
+"n70": 3,
+"mid70": "4 Jan",
+"n_leaf": 14,
+"mid_leaf": "11 Jan",
+"diff": 6.3
+},
+{
+"key": "Hibbertia stellaris",
+"common": "Guinea Flower",
+"n70": 2,
+"mid70": "6 Dec",
+"n_leaf": 17,
+"mid_leaf": "16 Nov",
+"diff": -20.0
+},
+{
+"key": "Hypocalymma angustifolium",
+"common": "White Myrtle",
+"n70": 5,
+"mid70": "4 Nov",
+"n_leaf": 11,
+"mid_leaf": "12 Nov",
+"diff": 7.9
+},
+{
+"key": "Isopogon anemonifolius",
+"common": "Broad-leaf Drumsticks",
+"n70": 3,
+"mid70": "22 Nov",
+"n_leaf": 10,
+"mid_leaf": "29 Oct",
+"diff": -24.4
+},
+{
+"key": "Kunzea ambigua",
+"common": "Tick Bush",
+"n70": 3,
+"mid70": "21 Nov",
+"n_leaf": 14,
+"mid_leaf": "24 Nov",
+"diff": 3.5
+},
+{
+"key": "Lambertia inermis",
+"common": "Chittick",
+"n70": 2,
+"mid70": "15 Jan",
+"n_leaf": 11,
+"mid_leaf": "12 Feb",
+"diff": 28.2
+},
+{
+"key": "Leptospermum polygalifolium",
+"common": "Mountain Tea-tree",
+"n70": 3,
+"mid70": "5 Nov",
+"n_leaf": 14,
+"mid_leaf": "28 Nov",
+"diff": 23.5
+},
+{
+"key": "Lythrum salicaria",
+"common": "Purple Loosestrife",
+"n70": 3,
+"mid70": "29 Jan",
+"n_leaf": 25,
+"mid_leaf": "1 Feb",
+"diff": 2.9
+},
+{
+"key": "Melaleuca spathulata",
+"common": null,
+"n70": 6,
+"mid70": "17 Nov",
+"n_leaf": 8,
+"mid_leaf": "17 Nov",
+"diff": -0.2
+},
+{
+"key": "Micromyrtus ciliata",
+"common": "Fringed Heath-myrtle",
+"n70": 3,
+"mid70": "7 Oct",
+"n_leaf": 25,
+"mid_leaf": "5 Sep",
+"diff": -32.3
+},
+{
+"key": "Olearia phlogopappa",
+"common": "Dusty Daisy-bush",
+"n70": 2,
+"mid70": "16 Oct",
+"n_leaf": 10,
+"mid_leaf": "5 Oct",
+"diff": -10.8
+},
+{
+"key": "Orthrosanthus multiflorus",
+"common": "Morning Flag",
+"n70": 4,
+"mid70": "12 Nov",
+"n_leaf": 9,
+"mid_leaf": "18 Nov",
+"diff": 6.4
+},
+{
+"key": "Phebalium squamulosum",
+"common": "Scaly Phebalium",
+"n70": 3,
+"mid70": "19 Oct",
+"n_leaf": 18,
+"mid_leaf": "23 Sep",
+"diff": -25.9
+},
+{
+"key": "Philotheca myoporoides",
+"common": "Long-leaf Wax Flower",
+"n70": 3,
+"mid70": "19 Oct",
+"n_leaf": 24,
+"mid_leaf": "4 Oct",
+"diff": -14.9
+},
+{
+"key": "Pomaderris intermedia",
+"common": "Citron Pomaderris",
+"n70": 3,
+"mid70": "1 Nov",
+"n_leaf": 11,
+"mid_leaf": "18 Sep",
+"diff": -43.3
+},
+{
+"key": "Prostanthera rotundifolia",
+"common": "Round-leaved Mint-bush",
+"n70": 3,
+"mid70": "7 Oct",
+"n_leaf": 10,
+"mid_leaf": "4 Oct",
+"diff": -3.5
+},
+{
+"key": "Senecio linearifolius",
+"common": "Fireweed Groundsel",
+"n70": 3,
+"mid70": "2 Feb",
+"n_leaf": 8,
+"mid_leaf": "15 Jan",
+"diff": -18.5
+},
+{
+"key": "Spyridium scortechinii",
+"common": "Pepper",
+"n70": 2,
+"mid70": "7 Aug",
+"n_leaf": 8,
+"mid_leaf": "1 Sep",
+"diff": 25.1
+},
+{
+"key": "Thryptomene saxicola",
+"common": "Rock Thryptomene",
+"n70": 2,
+"mid70": "3 Jul",
+"n_leaf": 10,
+"mid_leaf": "30 Jun",
+"diff": -3.8
+},
+{
+"key": "Veronica perfoliata",
+"common": "Digger's Speedwell",
+"n70": 3,
+"mid70": "18 Dec",
+"n_leaf": 10,
+"mid_leaf": "20 Nov",
+"diff": -28.0
+},
+{
+"key": "Verticordia galeata",
+"common": null,
+"n70": 2,
+"mid70": "29 Nov",
+"n_leaf": 17,
+"mid_leaf": "28 Nov",
+"diff": -0.9
+},
+{
+"key": "Verticordia plumosa",
+"common": "Plumed Featherflower",
+"n70": 3,
+"mid70": "24 Nov",
+"n_leaf": 14,
+"mid_leaf": "3 Dec",
+"diff": 8.5
+},
+{
+"key": "Zieria arborescens",
+"common": "Stinkwood",
+"n70": 2,
+"mid70": "5 Oct",
+"n_leaf": 8,
+"mid_leaf": "21 Sep",
+"diff": -14.5
+}
+],
+"warmth": {
+"60": {
+"est": -6.7,
+"lo": -10.0,
+"hi": -3.4,
+"n_plants": 201,
+"n_plant_years": 603,
+"drop_one": [
+-6.7,
+-6.4,
+-5.9,
+-7.3,
+-5.9,
+-8.6,
+-6.6,
+-6.1
+]
+},
+"90": {
+"est": -8.3,
+"lo": -12.1,
+"hi": -4.5,
+"n_plants": 201,
+"n_plant_years": 603,
+"drop_one": [
+-8.3,
+-8.6,
+-7.2,
+-9.2,
+-7.5,
+-10.1,
+-7.9,
+-7.4
+]
+}
+}
+},
+"blankN": {
+"n_plants": 93,
+"n_seasons70": 342,
+"diff": {
+"est": -14.2,
+"lo": -21.3,
+"hi": -7.1,
+"n": 93
+},
+"n_earlier": 65,
+"joined": {
+"est": -5.1,
+"lo": -8.5,
+"hi": -1.7
+},
+"leaflets_only": {
+"est": -5.5,
+"lo": -8.2,
+"hi": -2.7
+},
+"last_gap": {
+"est": -45.9,
+"lo": -53.3,
+"hi": -38.3,
+"n": 93
+},
+"diff_trimmed": {
+"est": -3.1,
+"lo": -9.7,
+"hi": 4.0,
+"n": 93
+},
+"table": [
+{
+"key": "Acacia alata",
+"common": "Winged Wattle",
+"n70": 3,
+"mid70": "12 Oct",
+"n_leaf": 21,
+"mid_leaf": "27 Jun",
+"diff": -107.2
+},
+{
+"key": "Acacia baileyana",
+"common": "Cootamundra Wattle",
+"n70": 3,
+"mid70": "8 Sep",
+"n_leaf": 22,
+"mid_leaf": "27 Aug",
+"diff": -11.9
+},
+{
+"key": "Acacia beckleri",
+"common": "Barrier Range Wattle",
+"n70": 3,
+"mid70": "24 Apr",
+"n_leaf": 9,
+"mid_leaf": "20 May",
+"diff": 25.3
+},
+{
+"key": "Acacia boormanii",
+"common": "Snowy River Wattle",
+"n70": 3,
+"mid70": "26 Sep",
+"n_leaf": 25,
+"mid_leaf": "31 Aug",
+"diff": -26.3
+},
+{
+"key": "Acacia cardiophylla",
+"common": "Wyalong Wattle",
+"n70": 3,
+"mid70": "3 Oct",
+"n_leaf": 10,
+"mid_leaf": "29 Aug",
+"diff": -35.1
+},
+{
+"key": "Acacia dawsonii",
+"common": "Poverty Wattle",
+"n70": 4,
+"mid70": "23 Sep",
+"n_leaf": 8,
+"mid_leaf": "9 Sep",
+"diff": -14.5
+},
+{
+"key": "Acacia kybeanensis",
+"common": "Kybean Wattle",
+"n70": 3,
+"mid70": "23 Aug",
+"n_leaf": 8,
+"mid_leaf": "27 Aug",
+"diff": 3.8
+},
+{
+"key": "Acacia podalyriifolia",
+"common": "Mount Morgan Wattle",
+"n70": 2,
+"mid70": "3 Oct",
+"n_leaf": 19,
+"mid_leaf": "2 Aug",
+"diff": -61.3
+},
+{
+"key": "Acacia pravissima",
+"common": "Ovens Wattle",
+"n70": 2,
+"mid70": "8 Oct",
+"n_leaf": 8,
+"mid_leaf": "1 Sep",
+"diff": -37.4
+},
+{
+"key": "Acacia pycnantha",
+"common": "Golden Wattle",
+"n70": 2,
+"mid70": "12 Oct",
+"n_leaf": 20,
+"mid_leaf": "10 Sep",
+"diff": -32.6
+},
+{
+"key": "Acacia ulicifolia",
+"common": "Prickly Moses",
+"n70": 4,
+"mid70": "17 Aug",
+"n_leaf": 10,
+"mid_leaf": "4 Aug",
+"diff": -13.0
+},
+{
+"key": "Allocasuarina littoralis",
+"common": "Black Sheoak",
+"n70": 2,
+"mid70": "18 Mar",
+"n_leaf": 13,
+"mid_leaf": "6 Jun",
+"diff": 79.8
+},
+{
+"key": "Angophora costata",
+"common": "Smooth-barked Apple",
+"n70": 2,
+"mid70": "29 Dec",
+"n_leaf": 16,
+"mid_leaf": "16 Jan",
+"diff": 17.9
+},
+{
+"key": "Anigozanthos flavidus",
+"common": "Tall Kangaroo Paw",
+"n70": 3,
+"mid70": "22 Jan",
+"n_leaf": 28,
+"mid_leaf": "2 Jan",
+"diff": -19.9
+},
+{
+"key": "Anigozanthos manglesii",
+"common": "Red And Green Kangaroo Paw",
+"n70": 3,
+"mid70": "28 Oct",
+"n_leaf": 8,
+"mid_leaf": "15 Oct",
+"diff": -12.4
+},
+{
+"key": "Asterolasia hexapetala",
+"common": null,
+"n70": 3,
+"mid70": "25 Oct",
+"n_leaf": 9,
+"mid_leaf": "15 Oct",
+"diff": -10.6
+},
+{
+"key": "Banksia ericifolia",
+"common": "Heath Banksia",
+"n70": 6,
+"mid70": "14 Jul",
+"n_leaf": 25,
+"mid_leaf": "9 Jun",
+"diff": -35.1
+},
+{
+"key": "Banksia integrifolia",
+"common": "Coast Coastal Banksia",
+"n70": 5,
+"mid70": "26 Jul",
+"n_leaf": 27,
+"mid_leaf": "18 May",
+"diff": -69.3
+},
+{
+"key": "Banksia oblongifolia",
+"common": "Fern-leaved Dwarf Banksia",
+"n70": 7,
+"mid70": "22 Jul",
+"n_leaf": 22,
+"mid_leaf": "30 May",
+"diff": -53.1
+},
+{
+"key": "Bauera rubioides",
+"common": "Wiry River Rose",
+"n70": 3,
+"mid70": "22 Oct",
+"n_leaf": 16,
+"mid_leaf": "6 Nov",
+"diff": 15.5
+},
+{
+"key": "Boronia heterophylla",
+"common": "Kalgan Boronia",
+"n70": 3,
+"mid70": "15 Dec",
+"n_leaf": 12,
+"mid_leaf": "30 Oct",
+"diff": -46.1
+},
+{
+"key": "Boronia microphylla",
+"common": "Small-leaved Boronia",
+"n70": 5,
+"mid70": "10 Oct",
+"n_leaf": 14,
+"mid_leaf": "4 Nov",
+"diff": 25.9
+},
+{
+"key": "Boronia muelleri",
+"common": "Forest Boronia",
+"n70": 6,
+"mid70": "18 Oct",
+"n_leaf": 12,
+"mid_leaf": "9 Oct",
+"diff": -8.6
+},
+{
+"key": "Boronia pinnata",
+"common": "Pinnate Boronia",
+"n70": 6,
+"mid70": "31 Oct",
+"n_leaf": 13,
+"mid_leaf": "25 Oct",
+"diff": -6.0
+},
+{
+"key": "Callicoma serratifolia",
+"common": "Black Wattle",
+"n70": 2,
+"mid70": "7 Dec",
+"n_leaf": 9,
+"mid_leaf": "23 Nov",
+"diff": -13.7
+},
+{
+"key": "Callistemon citrinus",
+"common": "Crimson Bottlebrush",
+"n70": 7,
+"mid70": "5 Feb",
+"n_leaf": 16,
+"mid_leaf": "25 Mar",
+"diff": 47.9
+},
+{
+"key": "Callistemon salignus",
+"common": "Willow Bottlebrush",
+"n70": 5,
+"mid70": "27 Nov",
+"n_leaf": 13,
+"mid_leaf": "17 Nov",
+"diff": -10.6
+},
+{
+"key": "Callistemon viminalis",
+"common": "Weeping Bottlebrush",
+"n70": 3,
+"mid70": "5 Feb",
+"n_leaf": 25,
+"mid_leaf": "9 Feb",
+"diff": 4.5
+},
+{
+"key": "Calostemma purpureum",
+"common": "Garland Lily",
+"n70": 4,
+"mid70": "12 Feb",
+"n_leaf": 21,
+"mid_leaf": "9 Feb",
+"diff": -3.2
+},
+{
+"key": "Correa baeuerlenii",
+"common": "Chef's Cap",
+"n70": 3,
+"mid70": "15 Jun",
+"n_leaf": 15,
+"mid_leaf": "13 Jun",
+"diff": -2.2
+},
+{
+"key": "Correa glabra",
+"common": "Rock Correa",
+"n70": 5,
+"mid70": "14 May",
+"n_leaf": 9,
+"mid_leaf": "3 Mar",
+"diff": -71.8
+},
+{
+"key": "Correa lawrenceana",
+"common": "Mountain Correa",
+"n70": 4,
+"mid70": "18 May",
+"n_leaf": 12,
+"mid_leaf": "4 Jun",
+"diff": 17.0
+},
+{
+"key": "Crowea saligna",
+"common": "Willow-leaved Crowea",
+"n70": 6,
+"mid70": "15 Jun",
+"n_leaf": 19,
+"mid_leaf": "28 Apr",
+"diff": -47.6
+},
+{
+"key": "Doryanthes excelsa",
+"common": "Gymea Lily",
+"n70": 2,
+"mid70": "16 Nov",
+"n_leaf": 24,
+"mid_leaf": "16 Nov",
+"diff": -0.4
+},
+{
+"key": "Epacris calvertiana",
+"common": null,
+"n70": 2,
+"mid70": "15 Oct",
+"n_leaf": 24,
+"mid_leaf": "3 Jul",
+"diff": -104.7
+},
+{
+"key": "Epacris impressa",
+"common": "Common Heath",
+"n70": 3,
+"mid70": "20 Jun",
+"n_leaf": 25,
+"mid_leaf": "31 May",
+"diff": -20.2
+},
+{
+"key": "Epacris purpurascens",
+"common": "Rigid Epacris",
+"n70": 3,
+"mid70": "23 Oct",
+"n_leaf": 8,
+"mid_leaf": "18 Aug",
+"diff": -65.5
+},
+{
+"key": "Eremophila drummondii",
+"common": "Drummond's Eremophila",
+"n70": 3,
+"mid70": "19 Nov",
+"n_leaf": 12,
+"mid_leaf": "5 Oct",
+"diff": -44.3
+},
+{
+"key": "Eriostemon australasius",
+"common": "Waxflower",
+"n70": 6,
+"mid70": "13 Nov",
+"n_leaf": 11,
+"mid_leaf": "25 Oct",
+"diff": -19.5
+},
+{
+"key": "Eucalyptus caesia",
+"common": "Gungurru",
+"n70": 2,
+"mid70": "23 Jul",
+"n_leaf": 12,
+"mid_leaf": "15 Aug",
+"diff": 22.7
+},
+{
+"key": "Grevillea baueri",
+"common": "Bauer's Grevillea",
+"n70": 4,
+"mid70": "14 Aug",
+"n_leaf": 17,
+"mid_leaf": "19 Jul",
+"diff": -25.7
+},
+{
+"key": "Grevillea dimorpha",
+"common": "Flame Grevillea",
+"n70": 6,
+"mid70": "4 Aug",
+"n_leaf": 17,
+"mid_leaf": "27 Aug",
+"diff": 22.7
+},
+{
+"key": "Grevillea floribunda",
+"common": "Seven Dwarfs Grevillea",
+"n70": 5,
+"mid70": "29 Sep",
+"n_leaf": 15,
+"mid_leaf": "3 Aug",
+"diff": -56.5
+},
+{
+"key": "Grevillea johnsonii",
+"common": "Johnson's Grevillea",
+"n70": 3,
+"mid70": "29 Dec",
+"n_leaf": 9,
+"mid_leaf": "8 Nov",
+"diff": -51.7
+},
+{
+"key": "Grevillea lavandulacea",
+"common": "Lavender Grevillea",
+"n70": 6,
+"mid70": "4 Oct",
+"n_leaf": 15,
+"mid_leaf": "11 Sep",
+"diff": -22.9
+},
+{
+"key": "Grevillea longifolia",
+"common": "Long-leaf Grevillea",
+"n70": 6,
+"mid70": "8 Nov",
+"n_leaf": 19,
+"mid_leaf": "8 Oct",
+"diff": -30.8
+},
+{
+"key": "Grevillea rosmarinifolia",
+"common": "Rosemary Grevillea",
+"n70": 7,
+"mid70": "7 Sep",
+"n_leaf": 14,
+"mid_leaf": "24 Jul",
+"diff": -44.1
+},
+{
+"key": "Grevillea speciosa",
+"common": "Red Spider Flower",
+"n70": 7,
+"mid70": "6 Oct",
+"n_leaf": 14,
+"mid_leaf": "23 Sep",
+"diff": -12.9
+},
+{
+"key": "Hakea cycloptera",
+"common": "Elm-seed Hakea",
+"n70": 4,
+"mid70": "15 Jun",
+"n_leaf": 19,
+"mid_leaf": "30 May",
+"diff": -16.5
+},
+{
+"key": "Hakea drupacea",
+"common": "Sweet Hakea",
+"n70": 4,
+"mid70": "4 Jun",
+"n_leaf": 25,
+"mid_leaf": "17 May",
+"diff": -18.1
+},
+{
+"key": "Hakea macraeana",
+"common": "Willow Needlewood",
+"n70": 2,
+"mid70": "13 Sep",
+"n_leaf": 10,
+"mid_leaf": "19 Sep",
+"diff": 5.8
+},
+{
+"key": "Hakea petiolaris",
+"common": "Sea-urchin Hakea",
+"n70": 4,
+"mid70": "22 May",
+"n_leaf": 12,
+"mid_leaf": "24 May",
+"diff": 1.9
+},
+{
+"key": "Hakea varia",
+"common": "Variable-leaved Hakea",
+"n70": 6,
+"mid70": "12 Mar",
+"n_leaf": 9,
+"mid_leaf": "27 May",
+"diff": 76.2
+},
+{
+"key": "Halgania anagalloides",
+"common": null,
+"n70": 2,
+"mid70": "10 Feb",
+"n_leaf": 8,
+"mid_leaf": "6 Feb",
+"diff": -3.3
+},
+{
+"key": "Hardenbergia comptoniana",
+"common": "Western Australian Coral-pea",
+"n70": 2,
+"mid70": "8 Nov",
+"n_leaf": 14,
+"mid_leaf": "19 Oct",
+"diff": -20.5
+},
+{
+"key": "Hardenbergia violacea",
+"common": "Native Lilac",
+"n70": 2,
+"mid70": "14 Sep",
+"n_leaf": 24,
+"mid_leaf": "13 Sep",
+"diff": -0.7
+},
+{
+"key": "Hibbertia empetrifolia",
+"common": "Tangled Guinea-flower",
+"n70": 5,
+"mid70": "4 Nov",
+"n_leaf": 25,
+"mid_leaf": "12 Oct",
+"diff": -23.3
+},
+{
+"key": "Hibbertia pedunculata",
+"common": "Stalked Guinea-flower",
+"n70": 6,
+"mid70": "3 Jan",
+"n_leaf": 23,
+"mid_leaf": "6 Jan",
+"diff": 2.5
+},
+{
+"key": "Hibbertia saligna",
+"common": null,
+"n70": 3,
+"mid70": "19 Oct",
+"n_leaf": 11,
+"mid_leaf": "30 Aug",
+"diff": -49.9
+},
+{
+"key": "Hibbertia scandens",
+"common": "Climbing Guinea Flower",
+"n70": 4,
+"mid70": "10 Jan",
+"n_leaf": 14,
+"mid_leaf": "11 Jan",
+"diff": 0.6
+},
+{
+"key": "Hibbertia stellaris",
+"common": "Guinea Flower",
+"n70": 3,
+"mid70": "1 Jan",
+"n_leaf": 17,
+"mid_leaf": "16 Nov",
+"diff": -45.9
+},
+{
+"key": "Hypocalymma angustifolium",
+"common": "White Myrtle",
+"n70": 6,
+"mid70": "6 Nov",
+"n_leaf": 11,
+"mid_leaf": "12 Nov",
+"diff": 6.0
+},
+{
+"key": "Indigofera australis",
+"common": "Australian Indigo",
+"n70": 2,
+"mid70": "16 Oct",
+"n_leaf": 22,
+"mid_leaf": "29 Sep",
+"diff": -16.5
+},
+{
+"key": "Isopogon anemonifolius",
+"common": "Broad-leaf Drumsticks",
+"n70": 3,
+"mid70": "22 Nov",
+"n_leaf": 10,
+"mid_leaf": "29 Oct",
+"diff": -24.4
+},
+{
+"key": "Kunzea ambigua",
+"common": "Tick Bush",
+"n70": 3,
+"mid70": "8 Nov",
+"n_leaf": 14,
+"mid_leaf": "24 Nov",
+"diff": 16.2
+},
+{
+"key": "Lambertia formosa",
+"common": "Mountain Devil",
+"n70": 2,
+"mid70": "14 Dec",
+"n_leaf": 13,
+"mid_leaf": "25 Mar",
+"diff": 101.1
+},
+{
+"key": "Lambertia inermis",
+"common": "Chittick",
+"n70": 3,
+"mid70": "24 Jan",
+"n_leaf": 11,
+"mid_leaf": "12 Feb",
+"diff": 19.1
+},
+{
+"key": "Leptospermum polygalifolium",
+"common": "Mountain Tea-tree",
+"n70": 3,
+"mid70": "1 Nov",
+"n_leaf": 14,
+"mid_leaf": "28 Nov",
+"diff": 27.5
+},
+{
+"key": "Leptospermum squarrosum",
+"common": "Peach Blossom Tea Tree",
+"n70": 3,
+"mid70": "4 May",
+"n_leaf": 15,
+"mid_leaf": "25 May",
+"diff": 21.4
+},
+{
+"key": "Lomandra leucocephala",
+"common": "Lomandra",
+"n70": 2,
+"mid70": "30 May",
+"n_leaf": 9,
+"mid_leaf": "11 Apr",
+"diff": -48.2
+},
+{
+"key": "Lythrum salicaria",
+"common": "Purple Loosestrife",
+"n70": 3,
+"mid70": "29 Jan",
+"n_leaf": 25,
+"mid_leaf": "1 Feb",
+"diff": 2.9
+},
+{
+"key": "Melaleuca spathulata",
+"common": null,
+"n70": 6,
+"mid70": "19 Nov",
+"n_leaf": 8,
+"mid_leaf": "17 Nov",
+"diff": -2.3
+},
+{
+"key": "Melaleuca thymifolia",
+"common": "Thyme Honeymyrtle",
+"n70": 2,
+"mid70": "10 May",
+"n_leaf": 17,
+"mid_leaf": "19 Jan",
+"diff": -111.6
+},
+{
+"key": "Micromyrtus ciliata",
+"common": "Fringed Heath-myrtle",
+"n70": 3,
+"mid70": "7 Oct",
+"n_leaf": 25,
+"mid_leaf": "5 Sep",
+"diff": -32.3
+},
+{
+"key": "Myoporum parvifolium",
+"common": "Creeping Boobialla",
+"n70": 3,
+"mid70": "28 Jan",
+"n_leaf": 9,
+"mid_leaf": "22 Jan",
+"diff": -6.4
+},
+{
+"key": "Olearia phlogopappa",
+"common": "Dusty Daisy-bush",
+"n70": 3,
+"mid70": "16 Oct",
+"n_leaf": 10,
+"mid_leaf": "5 Oct",
+"diff": -11.3
+},
+{
+"key": "Orthrosanthus multiflorus",
+"common": "Morning Flag",
+"n70": 4,
+"mid70": "12 Nov",
+"n_leaf": 9,
+"mid_leaf": "18 Nov",
+"diff": 6.4
+},
+{
+"key": "Pelargonium rodneyanum",
+"common": "Magenta Pelargonium",
+"n70": 2,
+"mid70": "5 Feb",
+"n_leaf": 17,
+"mid_leaf": "13 Jan",
+"diff": -23.6
+},
+{
+"key": "Phebalium squamulosum",
+"common": "Scaly Phebalium",
+"n70": 7,
+"mid70": "1 Oct",
+"n_leaf": 18,
+"mid_leaf": "23 Sep",
+"diff": -7.7
+},
+{
+"key": "Philotheca myoporoides",
+"common": "Long-leaf Wax Flower",
+"n70": 5,
+"mid70": "15 Nov",
+"n_leaf": 24,
+"mid_leaf": "4 Oct",
+"diff": -41.5
+},
+{
+"key": "Pomaderris intermedia",
+"common": "Citron Pomaderris",
+"n70": 3,
+"mid70": "1 Nov",
+"n_leaf": 11,
+"mid_leaf": "18 Sep",
+"diff": -43.3
+},
+{
+"key": "Prostanthera rotundifolia",
+"common": "Round-leaved Mint-bush",
+"n70": 3,
+"mid70": "7 Oct",
+"n_leaf": 10,
+"mid_leaf": "4 Oct",
+"diff": -3.5
+},
+{
+"key": "Ranunculus collinus",
+"common": "Strawberry Buttercup",
+"n70": 3,
+"mid70": "30 Sep",
+"n_leaf": 16,
+"mid_leaf": "17 Oct",
+"diff": 17.3
+},
+{
+"key": "Senecio linearifolius",
+"common": "Fireweed Groundsel",
+"n70": 4,
+"mid70": "13 Mar",
+"n_leaf": 8,
+"mid_leaf": "15 Jan",
+"diff": -57.5
+},
+{
+"key": "Spyridium scortechinii",
+"common": "Pepper",
+"n70": 2,
+"mid70": "7 Aug",
+"n_leaf": 8,
+"mid_leaf": "1 Sep",
+"diff": 25.1
+},
+{
+"key": "Tetratheca ciliata",
+"common": "Pink-bells",
+"n70": 2,
+"mid70": "18 Oct",
+"n_leaf": 9,
+"mid_leaf": "6 Oct",
+"diff": -11.9
+},
+{
+"key": "Tetratheca thymifolia",
+"common": "Black-eyed Susan",
+"n70": 2,
+"mid70": "15 Oct",
+"n_leaf": 17,
+"mid_leaf": "12 Oct",
+"diff": -2.9
+},
+{
+"key": "Thryptomene saxicola",
+"common": "Rock Thryptomene",
+"n70": 5,
+"mid70": "10 Jun",
+"n_leaf": 10,
+"mid_leaf": "30 Jun",
+"diff": 19.2
+},
+{
+"key": "Veronica perfoliata",
+"common": "Digger's Speedwell",
+"n70": 3,
+"mid70": "18 Dec",
+"n_leaf": 10,
+"mid_leaf": "20 Nov",
+"diff": -28.0
+},
+{
+"key": "Verticordia galeata",
+"common": null,
+"n70": 2,
+"mid70": "29 Nov",
+"n_leaf": 17,
+"mid_leaf": "28 Nov",
+"diff": -0.9
+},
+{
+"key": "Verticordia plumosa",
+"common": "Plumed Featherflower",
+"n70": 4,
+"mid70": "30 Nov",
+"n_leaf": 14,
+"mid_leaf": "3 Dec",
+"diff": 3.3
+},
+{
+"key": "Westringia longifolia",
+"common": "Long-leaved Westringia",
+"n70": 2,
+"mid70": "19 Sep",
+"n_leaf": 11,
+"mid_leaf": "11 Aug",
+"diff": -38.3
+},
+{
+"key": "Zieria arborescens",
+"common": "Stinkwood",
+"n70": 5,
+"mid70": "11 Oct",
+"n_leaf": 8,
+"mid_leaf": "21 Sep",
+"diff": -20.9
+}
+],
+"warmth": {
+"60": {
+"est": -5.4,
+"lo": -9.5,
+"hi": -1.2,
+"n_plants": 360,
+"n_plant_years": 1103,
+"drop_one": [
+-5.7,
+-5.3,
+-4.9,
+-6.7,
+-3.7,
+-7.3,
+-4.6,
+-4.6
+]
+},
+"90": {
+"est": -6.6,
+"lo": -11.2,
+"hi": -2.0,
+"n_plants": 360,
+"n_plant_years": 1103,
+"drop_one": [
+-6.9,
+-7.0,
+-6.2,
+-8.1,
+-5.0,
+-8.5,
+-5.7,
+-5.4
+]
+}
+}
+}
+},
+"gap_years": [
+[
+1974,
+38
+],
+[
+1975,
+15
+],
+[
+1976,
+13
+],
+[
+1978,
+1
+],
+[
+1981,
+3
+]
+],
+"n_rows": 1558,
+"n_named": 1508,
+"n_species": 910,
+"n_in_leaflets": 169,
+"n_F": 29260,
+"temp_1970s": 12.6,
+"temp_recent": 13.6,
+"cooler_by": 1.0
+}

@@ -19,6 +19,21 @@ Live site: https://rossed.github.io/canberra-bloom-record/
 Note: `data/raw/` (original ANBG HTML) and `data/fff/pdf/` (Friends PDFs) are not committed; the download scripts fetch them.
 Credits: leaflets © Australian National Botanic Gardens and Friends of the ANBG volunteers; taxonomy from ALA; temperature BOM ACORN-SAT; rainfall ERA5 via Open-Meteo.
 
+## Plant groups (trees, shrubs, herbs)
+`data/plant_groups.json` holds each analysed plant's group: suggested from AusTraits 8.0.0 growth-form descriptions
+(CC BY 4.0, https://doi.org/10.5281/zenodo.24543275), then checked by reviewers in a spreadsheet. To apply reviewed
+copies (several reviewers' files can be given; disagreements are printed):
+
+    python3 pipeline/group_reviews.py review1.xlsx review2.xlsx
+    python3 pipeline/14_groups_1970s.py && python3 pipeline/11_report.py && python3 pipeline/facts.py
+
+## The 1974–81 weekly records
+Volunteers' weekly flowering cards (N not flowering, B bud, F flowering, D dead, R removed), later transcribed to a
+spreadsheet. `data/1970s/weekly_records.json` is the parsed, name-matched form; `13_1970s_records.py` rebuilds it if the
+spreadsheet is placed at `data/1970s/original.xlsx` (not committed). `14_groups_1970s.py` writes `site/data/groups.json`
+and `site/data/history.json`. Blank weeks are ambiguous, so a strict reading (main) and a blank = not flowering reading
+are both reported.
+
 ## Checking accuracy
 The site's **3 · Check accuracy** page lets a reviewer mark a stratified random sample (one brochure per year) against the originals and review ALA name changes. Put exported result files in `validation/`, then:
 
@@ -30,7 +45,9 @@ A record is used only if the leaflet prints BOTH the genus in full and the speci
 species, genus-only names ("sp."), abbreviated genera ("H. suaveolens"), hybrids and names the Atlas of Living
 Australia doesn't recognise are kept for display but excluded from analysis; each record carries its reason
 (`excluded` in data/brochures.json). Every other assumption, with counts, is generated in `pipeline/facts.py`
-(`assumptions`) and shown identically on the Findings page and in section 7 of the report.
+(`assumptions`) and shown identically on the Findings page and in section 9 of the report.
+Ferns, conifers and cycads (no flowers) are excluded; misspelt genera that ALA doesn't recognise are corrected to the
+closest genus printed correctly elsewhere in the leaflets (`05_taxonomy.py`).
 
 ## Keeping the website and report consistent
 Headline figures and the plain-language summary sentences are defined once in `pipeline/facts.py`.
