@@ -622,7 +622,7 @@ s += bullets([
 _M, _MB = HI["modes"]["strict"], HI["modes"]["blankN"]
 _w, _wb, _w9 = _M["warmth"]["60"], _MB["warmth"]["60"], _M["warmth"]["90"]
 s += [PageBreak(), P("7 · BACK TO THE 1970s", "eyebrow"), P("Weekly records from 1974 to 1981", "h1"),
-      P(f"From 1974 to 1981, volunteers at the Gardens kept a card for each of {FX['h70_n_rows']} plants and marked it week by week as not flowering (N), in bud (B) or flowering (F). The cards were handwritten and later typed into a spreadsheet, which records {FX['h70_n_F']} weeks of flowering. They were kept for a different purpose from the leaflets, by different people and in different ways, so they are used here as a separate check. <b>{FX['sentence_1970s']}</b>"),
+      P(f"From 1974 to 1981, volunteers at the Gardens kept a card for each of {FX['h70_n_rows']} plants and marked it week by week as not flowering (N), in bud (B) or flowering (F). The cards were handwritten and later typed into a spreadsheet, which records {FX['h70_n_F']} weeks of flowering. The records were brought together by Dr John Busby. They were kept for a different purpose from the leaflets, by different people and in different ways, so they are used here as a separate check. <b>{FX['sentence_1970s']}</b>"),
       stat_band([(f"{FX['h70_warmth']} d", f"earlier per °C within 1974–81 ({_w['n_plants']} plants, 95% CI {FX['h70_warmth_ci']})"),
                  (f"{FX['h70_diff']} d", f"earlier mid-flowering in the leaflets than in the 1970s records ({_M['n_plants']} plants, 95% CI {FX['h70_diff_ci']})"),
                  (FX["h70_cooler"], f"how much cooler 1974–81 was than 1997–{LY}"),
@@ -681,7 +681,7 @@ gl = [("Mid-flowering date", "The middle of the dates a plant was mentioned in a
       ("ACORN-SAT, ERA5", "The Bureau of Meteorology's adjusted temperature record, and a global weather reanalysis used to fill recent months and rainfall.")]
 s += [data_table(["Term", "Meaning"], [[f"<b>{a}</b>", b] for a, b in gl], [W * .26, W * .74])]
 s += [P("Credits and sources", "h2"),
-      P(f"Leaflets written by the volunteers of the Australian National Botanic Gardens and the Friends of the ANBG. Short excerpts are used for analysis only. Plant names: Atlas of Living Australia. Temperature: Bureau of Meteorology ACORN-SAT (CC BY). Rainfall and recent temperature: Copernicus ERA5 via Open-Meteo (CC BY 4.0). Growth forms: AusTraits 8.0.0 (CC BY 4.0). 1974–81 weekly records: kept by ANBG volunteers, transcribed from their cards. The website, code and processed data are at <link href='{SITE}' color='{ACCENT}'>{SITE}</link> and <link href='{REPO}' color='{ACCENT}'>{REPO}</link>. Report generated {GEN}.", "small")]
+      P(f"Leaflets written by the volunteers of the Australian National Botanic Gardens and the Friends of the ANBG. Short excerpts are used for analysis only. Plant names: Atlas of Living Australia. Temperature: Bureau of Meteorology ACORN-SAT (CC BY). Rainfall and recent temperature: Copernicus ERA5 via Open-Meteo (CC BY 4.0). Growth forms: AusTraits 8.0.0 (CC BY 4.0). 1974–81 weekly records: brought together by Dr John Busby from ANBG volunteers' cards, later transcribed to a spreadsheet. The website, code and processed data are at <link href='{SITE}' color='{ACCENT}'>{SITE}</link> and <link href='{REPO}' color='{ACCENT}'>{REPO}</link>. Report generated {GEN}.", "small")]
 
 doc.build(s)
 print("wrote", os.path.relpath(OUT, ROOT), f"{os.path.getsize(OUT) / 1e6:.1f} MB")

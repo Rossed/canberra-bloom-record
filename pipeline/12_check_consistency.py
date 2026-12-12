@@ -64,6 +64,7 @@ REQUIRED = {
 }
 # ---- wording that must never come back ---------------------------------------------------------------
 FORBIDDEN = [
+    r"kept by ANBG volunteers, transcribed",
     r"\bbrochures?\b", r"wet years (tend|tended)? ?to flower later", r"wetter[- ]than[- ](usual|trend) years flowered later",
     r"about 11 pages", r"2009, 2013 and 2023", r"\bNaN\b", r"\bundefined\b", r"\bnull\b", r"\bInfinity\b",
     r"couldn't be drawn",                        # a Findings section failed (see safely() in index.html)
@@ -113,6 +114,9 @@ def main():
     # report pages mentioned on the front page must match the real PDF
     F["report_pages_phrase"] = f"{F['report_pages']} pages"
     REQUIRED["report_pages_phrase"] = ["about"]
+    # the 1974-81 records must be credited to the person who compiled them, everywhere they appear
+    F["credit_1970s"] = "brought together by Dr John Busby"
+    REQUIRED["credit_1970s"] = ["about", "analysis", "report"]
     problems = []
     # the website's copy of the facts must match a fresh calculation from the data
     site_facts = json.load(open(os.path.join(ROOT, "site", "data", "facts.json")))

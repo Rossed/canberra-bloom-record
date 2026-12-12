@@ -17,7 +17,7 @@ Extraction + phenology analysis of the Australian National Botanic Gardens flowe
 Live site: https://rossed.github.io/canberra-bloom-record/
 
 Note: `data/raw/` (original ANBG HTML) and `data/fff/pdf/` (Friends PDFs) are not committed; the download scripts fetch them.
-Credits: leaflets © Australian National Botanic Gardens and Friends of the ANBG volunteers; taxonomy from ALA; temperature BOM ACORN-SAT; rainfall ERA5 via Open-Meteo.
+Credits: leaflets © Australian National Botanic Gardens and Friends of the ANBG volunteers; 1974–81 weekly records brought together by Dr John Busby; taxonomy from ALA; temperature BOM ACORN-SAT; rainfall ERA5 via Open-Meteo.
 
 ## Plant groups (trees, shrubs, herbs)
 `data/plant_groups.json` holds each analysed plant's group: suggested from AusTraits 8.0.0 growth-form descriptions
@@ -28,7 +28,7 @@ copies (several reviewers' files can be given; disagreements are printed):
     python3 pipeline/14_groups_1970s.py && python3 pipeline/11_report.py && python3 pipeline/facts.py
 
 ## The 1974–81 weekly records
-Volunteers' weekly flowering cards (N not flowering, B bud, F flowering, D dead, R removed), later transcribed to a
+Volunteers' weekly flowering cards, brought together by Dr John Busby (N not flowering, B bud, F flowering, D dead, R removed), later transcribed to a
 spreadsheet. `data/1970s/weekly_records.json` is the parsed, name-matched form; `13_1970s_records.py` rebuilds it if the
 spreadsheet is placed at `data/1970s/original.xlsx` (not committed). `14_groups_1970s.py` writes `site/data/groups.json`
 and `site/data/history.json`. Blank weeks are ambiguous, so a strict reading (main) and a blank = not flowering reading
